@@ -1,0 +1,1860 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centro Educacional Doce Infância | Gestão Escolar</title>
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css?v=15" />
+
+  <!-- Scripts vitais carregados via defer no head -->
+  <script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.js" defer></script>
+  <script src="/js/components/setup.js?v=4" defer></script>
+  <script src="/js/components/utils.js?v=2" defer></script>
+  <script src="/js/components/auth.js" defer></script>
+  <script src="/js/components/navigation.js?v=3" defer></script>
+  <script src="/js/components/content.js" defer></script>
+  <script src="/js/components/carousel.js" defer></script>
+  <script src="/js/components/mural.js" defer></script>
+  <script src="/js/components/students.js" defer></script>
+  <script src="/js/components/messages.js" defer></script>
+  <script src="/js/components/blocks.js" defer></script>
+  <script src="/js/components/editor.js" defer></script>
+  <script src="/js/app.js?v=14" defer></script>
+</head>
+
+<body>
+  <div class="bg-shape bg-shape-1"></div>
+  <div class="bg-shape bg-shape-2"></div>
+
+  <main class="layout">
+    <section id="site-view" class="site-shell">
+      <div class="site-utility">
+        <p class="utility-text" data-edit-key="utility_address">Av. Camapuã, nº 2366 - Bairro Novo Aleixo - Manaus/AM
+        </p>
+        <div class="utility-actions">
+          <span class="utility-pill" data-edit-key="utility_badge">Matrículas abertas</span>
+          <button class="utility-link" data-public-page="login" data-edit-key="utility_link">Área da família</button>
+        </div>
+      </div>
+
+
+
+      <header class="site-header">
+        <div class="brand-wrap">
+          <img src="assets/images/logo.jpeg" alt="Logotipo Doce Infância" class="brand-logo" />
+          <div class="brand-copy">
+            <h1 data-edit-key="brand_title">Centro Educacional Doce Infância</h1>
+            <p data-edit-key="brand_subtitle">Formação integral com acolhimento, excelência e parceria com as famílias.
+            </p>
+          </div>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Abrir menu principal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <nav class="public-nav" aria-label="Menu principal">
+          <button class="public-nav-btn active" data-public-page="home" data-edit-key="nav_item_home">Início</button>
+          <button class="public-nav-btn" data-public-page="institution"
+            data-edit-key="nav_item_institution">Instituição</button>
+          <button class="public-nav-btn" data-public-page="education" data-edit-key="nav_item_education">Ensino</button>
+          <button class="public-nav-btn" data-public-page="convenios"
+            data-edit-key="nav_item_convenios">Convênios</button>
+          <button class="public-nav-btn" data-public-page="mural" data-edit-key="nav_item_mural">Mural</button>
+          <button class="public-nav-btn" data-public-page="login" data-edit-key="nav_item_login">Login</button>
+        </nav>
+      </header>
+
+      <section id="public-home" class="public-page">
+        <section class="home-hero">
+          <div class="hero-slider" aria-label="Destaques do colégio">
+            <article class="hero-slide is-active" data-hero-slide data-media-key="heroSlide1">
+              <div class="hero-copy">
+                <p class="hero-kicker">Centro Educacional Doce Infância</p>
+                <h2>Pequenos passos, grandes conquistas.</h2>
+                <p>
+                  Portal completo para pais: desempenho escolar, documentos, financeiro e comunicação
+                  da escola em um so lugar.
+                </p>
+                <div class="hero-actions">
+                  <button data-public-page="login">Entrar no portal</button>
+                  <button class="ghost-btn" data-public-page="institution">Conheça a
+                    instituição</button>
+                </div>
+              </div>
+              <ul class="hero-badges">
+                <li>Educação Infantil 2 a 5 anos</li>
+                <li>Fundamental I 1º ao 5º ano</li>
+                <li>Turnos: 07h-11h e 13h-17h</li>
+              </ul>
+            </article>
+
+            <article class="hero-slide" data-hero-slide data-media-key="heroSlide2">
+              <div class="hero-copy">
+                <p class="hero-kicker">Rotina da família</p>
+                <h2>Transparência diária no desenvolvimento dos filhos.</h2>
+                <p>
+                  Acompanhe frequência, devolutivas pedagógicas e atividades da turma com notificações
+                  organizadas por etapa de ensino.
+                </p>
+                <div class="hero-actions">
+                  <button data-public-page="education">Ver estrutura de ensino</button>
+                </div>
+              </div>
+              <ul class="hero-badges">
+                <li>Comunicados oficiais centralizados</li>
+                <li>Histórico de documentos e aprovações</li>
+                <li>Controle financeiro com vencimentos</li>
+              </ul>
+            </article>
+
+            <article class="hero-slide" data-hero-slide data-media-key="heroSlide3">
+              <div class="hero-copy">
+                <p class="hero-kicker">Ambiente seguro e humano</p>
+                <h2>Parceria escola-família para cada fase da aprendizagem.</h2>
+                <p>
+                  Equipe pedagógica, secretaria e coordenação em diálogo contínuo para apoiar o progresso
+                  acadêmico e socioemocional dos estudantes.
+                </p>
+                <div class="hero-actions">
+                  <button class="ghost-btn" data-public-page="login">Acessos admin e
+                    pais</button>
+                </div>
+              </div>
+              <ul class="hero-badges">
+                <li>Avaliações e acompanhamento individual</li>
+                <li>Protocolos institucionais de segurança</li>
+                <li>Gestão escolar digital e responsiva</li>
+              </ul>
+            </article>
+
+            <button class="carousel-control prev" type="button" aria-label="Slide anterior" data-carousel-target="hero"
+              data-carousel-action="prev">
+              &#8249;
+            </button>
+            <button class="carousel-control next" type="button" aria-label="Próximo slide" data-carousel-target="hero"
+              data-carousel-action="next">
+              &#8250;
+            </button>
+
+            <div class="carousel-dots">
+              <button class="carousel-dot is-active" type="button" aria-label="Slide 1" data-carousel-target="hero"
+                data-carousel-action="go" data-index="0"></button>
+              <button class="carousel-dot" type="button" aria-label="Slide 2" data-carousel-target="hero"
+                data-carousel-action="go" data-index="1"></button>
+              <button class="carousel-dot" type="button" aria-label="Slide 3" data-carousel-target="hero"
+                data-carousel-action="go" data-index="2"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-block">
+          <div class="photo-ribbon">
+            <article class="photo-tile">
+              <img class="photo-media" src="assets/images/site-media-homeRibbon1-1772481944531-1459.jpg"
+                data-media-key="homeRibbon1" alt="Crianças em brincadeira coletiva no ambiente escolar"
+                loading="lazy" />
+              <div class="photo-caption">Brincadeiras coletivas e convivência</div>
+            </article>
+            <article class="photo-tile">
+              <img class="photo-media" src="assets/images/site-media-homeRibbon2-1772481978232-2378.jpg"
+                data-media-key="homeRibbon2" alt="Criança realizando atividade com brinquedos didáticos"
+                loading="lazy" />
+              <div class="photo-caption">Atividades com brinquedos didáticos</div>
+            </article>
+            <article class="photo-tile">
+              <img class="photo-media" src="assets/images/site-media-homeRibbon3-1772482028338-9637.jpg"
+                data-media-key="homeRibbon3" alt="Grupo de estudantes em dinâmica pedagógica" loading="lazy" />
+              <div class="photo-caption">Aprendizagem ativa em grupo</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-block premium-content-block" style="display: flex; flex-direction: column; align-items: center; max-width: 1000px; margin: 0 auto; gap: 40px; padding: 40px 20px;">
+          <div class="premium-page-intro" style="text-align: center;">
+            <div style="width: 40px; height: 3px; background: #288df7; margin: 0 auto 12px; border-radius: 999px;"></div>
+            <h2 class="premium-title" style="color: #0b377f; font-size: 1.8rem;" data-edit-key="home_essencia_title">A Essência da Nossa Educação</h2>
+            <p style="color: #4a668c; max-width: 600px; margin: 12px auto 0;" data-edit-key="home_essencia_sub">Conheça os princípios que guiam o Centro Educacional Doce Infância e nossa proposta pedagógica fundamentada no Projeto Político Pedagógico.</p>
+          </div>
+
+          <!-- Feature Row 1 -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 100%; align-items: center;">
+            <div>
+              <div style="display: inline-block; background: #eef5ff; border: 1px solid #c2deff; border-radius: 999px; padding: 6px 16px; color: #154c9d; font-weight: 800; font-size: 0.85rem; margin-bottom: 12px;" data-edit-key="home_missao_label">Nossa Missão</div>
+              <p style="color: #445c7e; line-height: 1.6; font-size: 1.05rem;" data-edit-key="txt_0029">Garantir educação de qualidade social, com acolhimento, cuidado e aprendizagem, promovendo desenvolvimento integral na Educação Infantil e progressão das aprendizagens no Ensino Fundamental I, com equidade, inclusão e participação das famílias.</p>
+              
+              <div style="display: inline-block; background: #eef5ff; border: 1px solid #c2deff; border-radius: 999px; padding: 6px 16px; color: #154c9d; font-weight: 800; font-size: 0.85rem; margin: 24px 0 12px;" data-edit-key="home_visao_label">Nossa Visão</div>
+              <p style="color: #445c7e; line-height: 1.6; font-size: 1.05rem;" data-edit-key="txt_0031">Ser referência local em educação infantil e anos iniciais, com gestão participativa, práticas inclusivas e resultados de aprendizagem construídos com a família.</p>
+            </div>
+            <div>
+              <img src="assets/images/site-media-teachingInfantil-1772676435318-9598.jpg" alt="Educação com acolhimento" style="width: 100%; border-radius: 20px; box-shadow: 0 16px 40px rgba(10, 45, 100, 0.08); object-fit: cover; height: 320px;" loading="lazy" />
+            </div>
+          </div>
+
+          <!-- Feature Row 2 -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 100%; align-items: center; margin-top: 10px;">
+            <div>
+              <img src="assets/images/site-media-teachingFundamental-1772659984727-4079.jpg" alt="Valores da escola" style="width: 100%; border-radius: 20px; box-shadow: 0 16px 40px rgba(10, 45, 100, 0.08); object-fit: cover; height: 320px;" loading="lazy" />
+            </div>
+            <div>
+              <div style="display: inline-block; background: #fdf5f5; border: 1px solid #ffe1e1; border-radius: 999px; padding: 6px 16px; color: #d03030; font-weight: 800; font-size: 0.85rem; margin-bottom: 20px;" data-edit-key="home_valores_label">Nossos Valores</div>
+              <ul style="list-style: none; padding: 0; color: #445c7e; line-height: 1.6; font-size: 1.05rem; display: grid; gap: 12px;">
+                <li style="display: flex; gap: 10px; align-items: start;" data-edit-key="txt_0033"><span style="color: #d03030; font-weight: 800;">•</span> Respeito à infância e aos direitos de aprendizagem</li>
+                <li style="display: flex; gap: 10px; align-items: start;" data-edit-key="txt_0034"><span style="color: #d03030; font-weight: 800;">•</span> Equidade, inclusão e valorização da diversidade</li>
+                <li style="display: flex; gap: 10px; align-items: start;" data-edit-key="txt_0035"><span style="color: #d03030; font-weight: 800;">•</span> Cultura de paz, diálogo e ética nas relações</li>
+                <li style="display: flex; gap: 10px; align-items: start;" data-edit-key="txt_0036"><span style="color: #d03030; font-weight: 800;">•</span> Corresponsabilidade entre escola e família</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-enrollment shadow-box" style="margin: 0 20px 40px; border-radius: 20px; overflow: hidden; max-width: 1100px; margin-left: auto; margin-right: auto;">
+          <div class="enrollment-content">
+            <div class="enrollment-copy">
+              <h3><span class="premium-highlight" data-edit-key="home_mat_title">Matrículas abertas</span></h3>
+              <p data-edit-key="txt_0041">
+                Solicite atendimento da secretaria para conhecer a proposta pedagógica, vagas por turma e orientações de adaptação escolar.
+              </p>
+              <ul class="list" style="margin-top: 15px;">
+                <li data-edit-key="home_mat_li1">Resposta rápida da equipe de atendimento</li>
+                <li data-edit-key="home_mat_li2">Orientação sobre documentação obrigatória</li>
+                <li data-edit-key="home_mat_li3">Agendamento de visita presencial</li>
+              </ul>
+            </div>
+            <form id="interest-form" class="enrollment-form" style="background: rgba(255,255,255,0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.8); border-radius: 16px; padding: 24px;">
+              <input name="name" placeholder="Nome do responsavel" required />
+              <input name="phone" placeholder="Telefone / WhatsApp" required />
+              <input name="email" type="email" placeholder="E-mail" required />
+              <select name="segment" required>
+                <option value="">Etapa de interesse</option>
+                <option value="infantil">Educação Infantil (2 a 5 anos)</option>
+                <option value="fundamental">Fundamental I (1º ao 5º ano)</option>
+              </select>
+              <button type="submit" class="action-btn" style="margin-top: 10px; width: 100%;">Enviar interesse</button>
+              <p id="interest-feedback" class="interest-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+
+        <section class="home-block" style="max-width: 1100px; margin: 0 auto; padding: 0 20px;">
+          <h3 class="section-title centered" data-edit-key="home_areas_title" style="color: #0b377f; font-size: 1.8rem; margin-top: 40px; margin-bottom: 24px;">Áreas de ensino</h3>
+          <div class="teaching-grid">
+            <article class="teaching-card infantil shadow-box">
+              <img class="teaching-bg-img" src="assets/images/site-media-teachingInfantil-1772676435318-9598.jpg"
+                data-media-key="teachingInfantil" alt="Educação Infantil" loading="lazy">
+              <div class="teaching-content">
+                <h4 data-edit-key="home_areas_inf_title">Educação Infantil</h4>
+                <p data-edit-key="home_areas_inf_desc">Turmas de 2 a 5 anos com foco em interações, brincadeiras e desenvolvimento integral.</p>
+                <button class="small-btn" data-public-page="education" data-edit-key="home_areas_inf_btn">Conhecer etapa</button>
+              </div>
+            </article>
+            <article class="teaching-card fundamental shadow-box">
+              <img class="teaching-bg-img" src="assets/images/site-media-teachingFundamental-1772659984727-4079.jpg"
+                data-media-key="teachingFundamental" alt="Fundamental I" loading="lazy">
+              <div class="teaching-content">
+                <h4 data-edit-key="home_areas_fun_title">Fundamental I</h4>
+                <p data-edit-key="home_areas_fun_desc">Do 1º ao 5º ano com progressão por habilidades, leitura, escrita e resolução de problemas.</p>
+                <button class="small-btn" data-public-page="education" data-edit-key="home_areas_fun_btn">Conhecer etapa</button>
+              </div>
+            </article>
+            <article class="teaching-card projects shadow-box">
+              <img class="teaching-bg-img" src="assets/images/site-media-teachingProjects-1772676484822-7611.jpg"
+                data-media-key="teachingProjects" alt="Projetos Integradores" loading="lazy">
+              <div class="teaching-content">
+                <h4 data-edit-key="home_areas_proj_title">Projetos Integradores</h4>
+                <p data-edit-key="home_areas_proj_desc">Vivências culturais, ciências, artes e atividades que conectam escola, família e território.</p>
+                <button class="small-btn" data-public-page="institution" data-edit-key="home_areas_proj_btn">Ver projetos</button>
+              </div>
+            </article>
+            <article class="teaching-card support shadow-box">
+              <img class="teaching-bg-img" src="assets/images/site-media-teachingSupport-1772676503239-1528.jpg"
+                data-media-key="teachingSupport" alt="Apoio Pedagógico" loading="lazy">
+              <div class="teaching-content">
+                <h4 data-edit-key="home_areas_sup_title">Apoio Pedagógico</h4>
+                <p data-edit-key="home_areas_sup_desc">Plano de acompanhamento individual, recomposição e devolutivas regulares para os pais.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-block premium-content-block" style="max-width: 1100px; margin: 40px auto; padding: 0 20px;">
+          <h3 class="section-title centered" data-edit-key="home_news_title">Acontece no Colégio</h3>
+          <div class="news-grid">
+            <article class="news-feature shadow-box">
+              <div style="position: relative; width: 100%; height: 260px;">
+                <img class="news-media" src="assets/images/site-media-newsFeatureMain-1772482199923-9902.jpg"
+                  data-media-key="newsFeatureMain" alt="Crianças em atividade de aprendizagem ativa em sala"
+                  loading="lazy" style="border-radius: 8px 8px 0 0; width: 100%; height: 100%; object-fit: cover;" />
+              </div>
+              <div class="news-content" style="padding: 1.5rem;">
+                <h4 data-edit-key="home_news_main_title">Práticas de aprendizagem ativa em sala</h4>
+                <p class="news-date" style="color: var(--color-gray); font-size: 0.85rem;" data-edit-key="home_news_main_date">
+                  Atualizado em 23/02/2026</p>
+                <p data-edit-key="home_news_main_desc">
+                  As turmas participam de sequencias didáticas com exploração, registro e partilha de
+                  resultados para fortalecer autonomia e protagonismo estudantil.
+                </p>
+                <button class="small-btn" data-public-page="institution" style="margin-top: 1rem;" data-edit-key="home_news_main_btn">Ler mais</button>
+              </div>
+            </article>
+            <div class="news-list" style="display: flex; flex-direction: column; gap: 14px;">
+              <article class="news-item shadow-box"
+                style="padding: 1rem; display: flex; align-items: center; gap: 1rem;">
+                <img class="news-thumb" src="assets/images/site-media-newsItem1-1772482331732-4496.jpg"
+                  data-media-key="newsItem1" alt="Crianças em mostra de experiências da Educação Infantil"
+                  loading="lazy" style="width: 80px; height: 80px; border-radius: 8px; object-fit: cover;" />
+                <div>
+                  <h5 style="margin: 0 0 0.5rem 0; font-size: 1rem; color: var(--color-primary);" data-edit-key="home_news_sub1_title">Mostra de experiências da Educação Infantil</h5>
+                  <p style="margin: 0; font-size: 0.9rem; line-height: 1.4; color: var(--color-text);" data-edit-key="home_news_sub1_desc">Atividades com famílias e exposição de registros das turmas de 2 a 5 anos.</p>
+                </div>
+              </article>
+              <article class="news-item shadow-box"
+                style="padding: 1rem; display: flex; align-items: center; gap: 1rem;">
+                <img class="news-thumb" src="assets/images/site-media-newsItem2-1772647041038-5192.jpg"
+                  data-media-key="newsItem2" alt="Estudantes em atividade da semana de leitura no Fundamental I"
+                  loading="lazy" style="width: 80px; height: 80px; border-radius: 8px; object-fit: cover;" />
+                <div>
+                  <h5 style="margin: 0 0 0.5rem 0; font-size: 1rem; color: var(--color-primary);" data-edit-key="home_news_sub2_title">Semana da leitura no Fundamental I</h5>
+                  <p style="margin: 0; font-size: 0.9rem; line-height: 1.4; color: var(--color-text);" data-edit-key="home_news_sub2_desc">Projetos de oralidade, leitura compartilhada e produção textual do 1º ao 5º ano.</p>
+                </div>
+              </article>
+              <article class="news-item shadow-box"
+                style="padding: 1rem; display: flex; align-items: center; gap: 1rem;">
+                <img class="news-thumb" src="assets/images/site-media-newsItem3-1772647090963-1603.jpg"
+                  data-media-key="newsItem3" alt="Grupo em atividade durante plantão pedagógico para responsáveis"
+                  loading="lazy" style="width: 80px; height: 80px; border-radius: 8px; object-fit: cover;" />
+                <div>
+                  <h5 style="margin: 0 0 0.5rem 0; font-size: 1rem; color: var(--color-primary);" data-edit-key="home_news_sub3_title">Plantão pedagógico para responsáveis</h5>
+                  <p style="margin: 0; font-size: 0.9rem; line-height: 1.4; color: var(--color-text);" data-edit-key="home_news_sub3_desc">Atendimento agendado para orientações individualizadas de aprendizagem.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-block premium-content-block"
+          style="background-color: var(--color-surface); padding: 3rem 0; margin-top: 2rem;">
+          <h3 class="section-title centered">Nossa Estrutura</h3>
+          <p class="centered" style="margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+            Ambientes organizados e preparados para brincar, investigar, conviver e aprender com segurança.</p>
+          <div class="structure-slider shadow-box" style="border-radius: 12px; overflow: hidden;">
+            <article class="structure-slide is-active" data-structure-slide>
+              <img class="structure-media" src="assets/images/site-media-structure1-1772646957319-7923.jpg"
+                data-media-key="structure1" alt="Sala pedagógica planejada para as turmas" loading="lazy" />
+              <div class="structure-content">
+                <h4>Salas pedagógicas planejadas</h4>
+                <p>Ambientes organizados por etapa, com recursos adequados para cada faixa
+                  étaria.</p>
+              </div>
+            </article>
+            <article class="structure-slide" data-structure-slide>
+              <img class="structure-media" src="assets/images/site-media-structure2-1772481787161-8901.jpg"
+                data-media-key="structure2" alt="Crianças em espaço de ludicidade e movimento" loading="lazy" />
+              <div class="structure-content">
+                <h4>Espaços de ludicidade</h4>
+                <p>Ambientes para movimento, exploração, convívio e desenvolvimento
+                  socioemocional.</p>
+              </div>
+            </article>
+            <article class="structure-slide" data-structure-slide>
+              <img class="structure-media" src="assets/images/site-media-structure3-1772481855404-7319.jpg"
+                data-media-key="structure3" alt="Atividades de biblioteca e leitura com recursos didáticos"
+                loading="lazy" />
+              <div class="structure-content">
+                <h4>Biblioteca e leitura</h4>
+                <p>Acervo de literatura infantil e apoio às rotinas de leitura do Fundamental
+                  I.</p>
+              </div>
+            </article>
+            <article class="structure-slide" data-structure-slide>
+              <img class="structure-media" src="assets/images/site-media-structure4-1772481898831-4639.jpg"
+                data-media-key="structure4" alt="Pátio com atividades coletivas e convivência" loading="lazy" />
+              <div class="structure-content">
+                <h4>Pátio e área de convivência</h4>
+                <p>Espaços monitorados para recreação, socialização e atividades coletivas.</p>
+              </div>
+            </article>
+            <button class="carousel-control prev" type="button" aria-label="Estrutura anterior"
+              data-carousel-target="structure" data-carousel-action="prev">
+              &#8249;
+            </button>
+            <button class="carousel-control next" type="button" aria-label="Proxima estrutura"
+              data-carousel-target="structure" data-carousel-action="next">
+              &#8250;
+            </button>
+            <div class="carousel-dots">
+              <button class="carousel-dot is-active" type="button" aria-label="Estrutura 1"
+                data-carousel-target="structure" data-carousel-action="go" data-index="0"></button>
+              <button class="carousel-dot" type="button" aria-label="Estrutura 2" data-carousel-target="structure"
+                data-carousel-action="go" data-index="1"></button>
+              <button class="carousel-dot" type="button" aria-label="Estrutura 3" data-carousel-target="structure"
+                data-carousel-action="go" data-index="2"></button>
+              <button class="carousel-dot" type="button" aria-label="Estrutura 4" data-carousel-target="structure"
+                data-carousel-action="go" data-index="3"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-block">
+          <h3 class="section-title centered">Quer saber mais?</h3>
+          <div class="know-more-grid">
+            <article class="media-card shadow-box" style="border-radius: 12px; overflow: hidden;">
+              <h4 style="background-color: var(--color-primary); color: white; padding: 1rem; margin: 0;">Apresentação
+                institucional</h4>
+              <div class="video-placeholder" style="border-radius: 0;">
+                <p>Vídeo institucional</p>
+                <button class="small-btn" data-public-page="institution">Acessar
+                  conteúdo</button>
+              </div>
+            </article>
+            <article class="agenda-card shadow-box" style="border-radius: 12px; padding: 1.5rem;">
+              <h4 style="color: var(--color-primary); margin-top: 0;">Agenda escolar</h4>
+              <ul class="list" style="margin-bottom: 1.5rem;">
+                <li>03/03 - Reunião de pais da Educação Infantil</li>
+                <li>07/03 - Encontro pedagógico Fundamental I</li>
+              </ul>
+              <p>Fique por dentro das datas de reuniões, festividades e recadastramento.</p>
+              <button class="small-btn" data-public-page="mural">Ver calendário
+                completo</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-block home-contact">
+          <h3 class="section-title centered">Contato e localização</h3>
+          <div class="home-contact-grid">
+            <article class="map-card"
+              style="padding: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 14px;">
+              <iframe
+                src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=pt-BR&amp;q=Av.%20Camapu%C3%A3,%202366,%20Bairro%20Novo%20Aleixo,%20Manaus/AM+(Centro%20Educacional%20Doce%20Infancia)&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+                width="100%" height="100%" style="border:0; min-height: 250px; display: block;" allowfullscreen=""
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </article>
+            <article class="info-card fade-up">
+              <h4>Atendimento</h4>
+              <p><strong>Endereço:</strong> Av. Camapuã, nº 2366 - Bairro Novo Aleixo
+                - Manaus/AM</p>
+              <p><strong>Telefone:</strong> (92) 99413-7068</p>
+              <p><strong>Horário:</strong> Segunda a sexta, 07h às 17h</p>
+            </article>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <div>
+            <h4 data-edit-key="footer_brand_title">Centro Educacional Doce Infância</h4>
+            <p data-edit-key="footer_brand_desc">Educação Infantil e Fundamental I com foco no desenvolvimento integral.
+            </p>
+          </div>
+          <div>
+            <h5 data-edit-key="footer_nav_title">Links rápidos</h5>
+            <ul class="footer-nav-list">
+              <li><button class="footer-link" data-public-page="institution"
+                  data-edit-key="footer_nav_inst">Instituição</button></li>
+              <li><button class="footer-link" data-public-page="education"
+                  data-edit-key="footer_nav_edu">Ensino</button></li>
+              <li><button class="footer-link" data-public-page="convenios"
+                  data-edit-key="footer_nav_conv">Convênios</button>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5 data-edit-key="footer_portal_title">Portal</h5>
+            <ul class="footer-nav-list">
+              <li><button class="footer-link" data-public-page="login" data-edit-key="footer_portal_login">Acessar área
+                  de
+                  pais</button></li>
+            </ul>
+          </div>
+        </footer>
+      </section>
+
+      <section id="public-institution" class="public-page hidden">
+        <div class="page-hero page-hero-institution" data-media-key="pageHeroInstitution">
+          <h2 data-edit-key="pageHeroInstitutionTitle">Instituição</h2>
+          <p data-edit-key="pageHeroInstitutionSub">
+            Conheça a identidade do Centro Educacional Doce Infância, com proposta pedagógica
+            fundamentada no PPP para Educação Infantil de 2 a 5 anos e Fundamental I do 1º ao 5º ano.
+          </p>
+        </div>
+
+        <div class="custom-carousel"
+          style="max-width: 900px; margin: 0 auto 40px; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-md);"
+          data-carousel-instance="institution_slider" data-transition="slide" data-autoplay="true" data-interval="4000">
+          <div class="custom-carousel-slides">
+            <div class="custom-carousel-slide is-active">
+              <img style="width: 100%; height: 450px; object-fit: cover;"
+                src="assets/images/site-media-teachingProjects-1772676484822-7611.jpg" alt="Alunos na sala de aula 1"
+                loading="lazy" />
+            </div>
+            <div class="custom-carousel-slide">
+              <img style="width: 100%; height: 450px; object-fit: cover;"
+                src="assets/images/site-media-teachingSupport-1772676503239-1528.jpg" alt="Alunos na sala de aula 2"
+                loading="lazy" />
+            </div>
+            <div class="custom-carousel-slide">
+              <img style="width: 100%; height: 450px; object-fit: cover;"
+                src="assets/images/site-media-homeRibbon1-1772481944531-1459.jpg" alt="Alunos na sala de aula 3"
+                loading="lazy" />
+            </div>
+            <div class="custom-carousel-slide">
+              <img style="width: 100%; height: 450px; object-fit: cover;"
+                src="assets/images/site-media-homeRibbon2-1772481978232-2378.jpg" alt="Alunos na sala de aula 4"
+                loading="lazy" />
+            </div>
+          </div>
+          <button class="carousel-control prev" data-carousel-target="institution_slider" data-carousel-action="prev"
+            aria-label="Anterior">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <button class="carousel-control next" data-carousel-target="institution_slider" data-carousel-action="next"
+            aria-label="Próximo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+          <div class="carousel-dots">
+            <button class="carousel-dot is-active" data-carousel-target="institution_slider" data-carousel-action="go"
+              data-carousel-index="0"></button>
+            <button class="carousel-dot" data-carousel-target="institution_slider" data-carousel-action="go"
+              data-carousel-index="1"></button>
+            <button class="carousel-dot" data-carousel-target="institution_slider" data-carousel-action="go"
+              data-carousel-index="2"></button>
+            <button class="carousel-dot" data-carousel-target="institution_slider" data-carousel-action="go"
+              data-carousel-index="3"></button>
+          </div>
+        </div>
+
+        <section class="institution-section">
+          <h3 class="section-title">Sobre a escola</h3>
+          <div class="institution-about-grid">
+            <article class="card">
+              <h4>Apresentação Institucional</h4>
+              <p>
+                O Centro Educacional Doce Infância, no exercício de sua autonomia pedagógica e administrativa e em
+                consonância com as normas do Sistema Municipal de Ensino de Manaus, apresenta sua proposta educativa
+                comprometida com a garantia do direito à educação, à aprendizagem e ao desenvolvimento integral dos
+                estudantes.
+              </p>
+              <p>
+                A proposta assegura a continuidade pedagógica entre a Educação Infantil e o Ensino Fundamental I, com
+                práticas sistemáticas de leitura, escrita e matemática, sem prejuízo do desenvolvimento socioemocional,
+                do repertório cultural e do protagonismo dos estudantes. O acolhimento, o cuidado e a aprendizagem
+                norteiam nossas ações diárias.
+              </p>
+            </article>
+
+            <article class="card">
+              <h4>Identificação da unidade</h4>
+              <ul class="list">
+                <li>Natureza: Instituição privada de educação básica</li>
+                <li>Etapas: Infantil 2 a 5 anos e Fundamental I 1º ao 5º ano</li>
+                <li>Endereço: Av. Camapua, 2366, Bairro Novo Aleixo, Manaus/AM</li>
+                <li>Horário de atendimento: segunda a sexta, 07h as 17h</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+
+        <section class="institution-section">
+          <h3 class="section-title">Contexto Socioterritorial</h3>
+          <div class="institution-about-grid">
+            <article class="card">
+              <h4>Inserção e Atendimento</h4>
+              <p>
+                O Centro Educacional Doce Infância está situado no Bairro Novo Aleixo, zona norte de Manaus/AM,
+                atendendo famílias do próprio bairro e do entorno. Assumimos o compromisso com o acolhimento, cuidado e
+                a aprendizagem, promovendo o desenvolvimento integral na Educação Infantil e garantindo a alfabetização
+                das crianças no Ensino Fundamental I.
+              </p>
+              <p>
+                Nosso território caracteriza-se pela diversidade sociocultural, o que demanda ações de fortalecimento do
+                vínculo entre escola e família, rotinas claras e comunicação efetiva para apoiar o estudante.
+              </p>
+            </article>
+
+            <article class="card">
+              <h4>Nossas Respostas Institucionais</h4>
+              <ul class="list">
+                <li>Fortalecimento contínuo do vínculo escola-família e devolutivas por evidências.</li>
+                <li>Projetos de leitura e ampliação de repertório cultural na Educação Infantil e Fundamental I.</li>
+                <li>Diagnóstico, monitoramento e recomposição de aprendizagens.</li>
+                <li>Mediação, cultura de paz e prevenção de conflitos.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-section">
+          <h3 class="section-title">Objetivos Estratégicos</h3>
+          <div class="institution-segments" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+            <article class="card">
+              <h4>Direito à Educação e Equidade</h4>
+              <p>
+                Apoios, intervenções e acompanhamento garantindo a aprendizagem de todos os estudantes por meio da
+                recomposição contínua (EF1) e documentação pedagógica (EI).
+              </p>
+            </article>
+
+            <article class="card">
+              <h4>Alfabetização e Raciocínio Lógico</h4>
+              <p>
+                Consolidação da alfabetização, fluência leitora e uso de resolução de problemas e jogos matemáticos
+                integrados a situações do cotidiano.
+              </p>
+            </article>
+
+            <article class="card">
+              <h4>Competências Socioemocionais</h4>
+              <p>
+                Promoção de rodas socioemocionais, ética, autonomia, práticas restaurativas e cultura de paz no ambiente
+                escolar.
+              </p>
+            </article>
+
+            <article class="card">
+              <h4>Ambientes Felizes e Seguros</h4>
+              <p>
+                Garantia de proteção integral e bem-estar, com rotinas de cuidado, monitoramento e acolhimento em
+                espaços planejados para a primeira infância e o EF1.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-section">
+          <h3 class="section-title">Metodologias e Rotinas Pedagógicas</h3>
+          <div class="institution-timeline" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+            <article class="timeline-item card">
+              <h4>Ambientes de Aprendizagem</h4>
+              <p>Organização intencional dos espaços (cantinhos/estações) focados na exploração e autonomia.</p>
+            </article>
+            <article class="timeline-item card">
+              <h4>Projetos Integradores</h4>
+              <p>Atividades interdisciplinares com temas centrais, problemas geradores e socialização das descobertas.
+              </p>
+            </article>
+            <article class="timeline-item card">
+              <h4>Ensino Explícito</h4>
+              <p>Quando necessário, para construir as bases da alfabetização, ortografia e estratégias matemáticas.</p>
+            </article>
+            <article class="timeline-item card">
+              <h4>Rotinas e Investigação</h4>
+              <p>Aprendizagem baseada em perguntas, leitura diária e rodas de conversa orientadas para o estudante.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-section">
+          <h3 class="section-title">Inclusão, Acessibilidade e Parceria com a Família</h3>
+          <div class="institution-about-grid">
+            <article class="card">
+              <h4>Educação Inclusiva Transversal</h4>
+              <p>
+                A ausência de laudo não impede o atendimento. Construímos Planos Educacionais Individualizados
+                (PEI/PAI), realizamos adaptações razoáveis de tempo, materiais e avaliações e priorizamos o
+                desenvolvimento e aprendizagens de estudantes com TEA e Síndrome de Down, entre outras necessidades.
+              </p>
+            </article>
+            <article class="card">
+              <h4>Rede de Proteção com as Famílias</h4>
+              <p>
+                A escola pactua rotinas e apoios através de reuniões bimestrais, plantões formativos e canais oficiais
+                de comunicação, visando engajamento, prevenção e monitoramento escolar para o bem-estar do aluno.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-section">
+          <h3 class="section-title">Missao, visao e valores</h3>
+          <div class="institution-pillars">
+            <article class="card">
+              <h4>Missão</h4>
+              <p>
+                Garantir educação de qualidade social, com acolhimento, cuidado e aprendizagem, promovendo
+                desenvolvimento integral na Educação Infantil e progressão das aprendizagens no Ensino Fundamental I,
+                com equidade, inclusão e participação das famílias.
+              </p>
+            </article>
+
+            <article class="card">
+              <h4>Visao</h4>
+              <p>
+                Ser referência local em educação infantil e anos iniciais, com gestão participativa,
+                práticas inclusivas e resultados de aprendizagem construidos com a família.
+              </p>
+            </article>
+
+            <article class="card">
+              <h4>Valores e Princípios Fundamentais</h4>
+              <ul class="list">
+                <li><strong>Direito à educação e equidade:</strong> Apoios e mediações para garantir a aprendizagem de
+                  todos.</li>
+                <li><strong>Gestão democrática e participação:</strong> Planejamento coletivo, diálogo com as famílias e
+                  transparência.</li>
+                <li><strong>Qualidade social da educação:</strong> Currículo coerente, avaliação formativa e melhoria
+                  contínua.</li>
+                <li><strong>Inclusão e acessibilidade:</strong> Adaptações razoáveis e eliminação de barreiras.</li>
+                <li><strong>Proteção integral:</strong> Ambientes seguros, rotinas de cuidado e acolhimento.</li>
+                <li><strong>Ética e cultura de paz:</strong> Mediação de conflitos e práticas restaurativas escolares.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-section">
+          <h3 class="section-title">Proposta pedagógica do PPP</h3>
+          <div class="institution-segments">
+            <article class="card">
+              <h4>Educação Infantil (2 a 5 anos)</h4>
+              <ul class="list">
+                <li>O cuidar e o educar são indissociáveis (alimentação, higiene e convivência).</li>
+                <li>Direitos assegurados: Conviver, Brincar, Participar, Explorar, Expressar e Conhecer-se.</li>
+                <li>Organização baseada em Campos de Experiência (O eu, o outro e o nós; Corpo, gestos e movimentos,
+                  etc).</li>
+                <li>Mediação criativa com múltiplas linguagens e exploração estética.</li>
+                <li>Avaliação por documentação pedagógica e relatórios bimestrais sem caráter classificatório.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h4>Ensino Fundamental I (1º ao 5º ano)</h4>
+              <ul class="list">
+                <li>Progressão por áreas (Linguagens, Matemática, Ciências da Natureza e Sociais).</li>
+                <li>Consolidação da alfabetização, fluência leitora e letramento.</li>
+                <li>Matemática orientada para raciocínio lógico e resolução de problemas práticos e jogos.</li>
+                <li>Metodologia baseada em ensino explícito (quando necessário), letramento e projetos integradores
+                  curriculares.</li>
+                <li>Recomposição contínua via ensino guiado e pequenos grupos para alunos com defasagens.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-section">
+          <h3 class="section-title">Como a escola organiza o trabalho</h3>
+          <div class="institution-timeline">
+            <article class="timeline-item card">
+              <h4>1. Planejamento pedagógico</h4>
+              <p>Planejamento anual, bimestral e semanal orientado por objetivos de aprendizagem.</p>
+            </article>
+            <article class="timeline-item card">
+              <h4>2. Acompanhamento contínuo</h4>
+              <p>Monitoramento da frequência, desenvolvimento e evidencias de aprendizagem por estudante.</p>
+            </article>
+            <article class="timeline-item card">
+              <h4>3. Devolutivas para famílias</h4>
+              <p>Reuniões, plantões pedagógicos e comunicados com orientações claras de acompanhamento.</p>
+            </article>
+            <article class="timeline-item card">
+              <h4>4. Melhoria permanente</h4>
+              <p>Revisao de práticas, formação docente e ajustes metodológicos ao longo do ano letivo.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-section">
+          <h3 class="section-title">Diferenciais institucionais</h3>
+          <div class="cards-grid compact-grid">
+            <article class="card">
+              <img src="assets/images/site-media-homeRibbon3-1772482028338-9637.jpg" alt="Ambiente acolhedor"
+                style="width: 100%; border-radius: 8px; margin-bottom: 12px; height: 180px; object-fit: cover;" />
+              <h4>Ambiente acolhedor</h4>
+              <p>Espaços preparados para brincar, investigar, conviver e aprender com segurança.</p>
+            </article>
+            <article class="card">
+              <img src="assets/images/site-media-education1-1772647355609-8387.jpg" alt="Inclusão e acessibilidade"
+                style="width: 100%; border-radius: 8px; margin-bottom: 12px; height: 180px; object-fit: cover;" />
+              <h4>Inclusao e acessibilidade</h4>
+              <p>Adaptacoes pedagógicas e suporte individualizado quando necessário para cada estudante.</p>
+            </article>
+            <article class="card">
+              <img src="assets/images/site-media-education2-1772647369638-2732.jpg" alt="Gestão participativa"
+                style="width: 100%; border-radius: 8px; margin-bottom: 12px; height: 180px; object-fit: cover;" />
+              <h4>Gestão participativa</h4>
+              <p>Dialogo permanente com pais e responsáveis na construção das trajetorias escolares.</p>
+            </article>
+            <article class="card">
+              <img src="assets/images/site-media-education3-1772647417772-8213.jpg" alt="Infraestrutura e Avaliação"
+                style="width: 100%; border-radius: 8px; margin-bottom: 12px; height: 180px; object-fit: cover;" />
+              <h4>Infraestrutura e Avaliação</h4>
+              <p>Cantinhos de leitura e resolução de problemas, avaliações baseadas em evidências concretas, construção
+                de mapas de habilidades, instrumentos de recomposição e intervenções precoces.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="institution-family-cta">
+          <h3>Parceria com as famílias</h3>
+          <p>
+            A escola compreende a família como parte essencial do processo educativo e mantém canais de
+            escuta, orientação e acompanhamento para cada etapa da formação.
+          </p>
+          <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <button class="small-btn ghost-btn" data-public-page="seguranca">Ver Protocolos de Segurança</button>
+          </div>
+        </section>
+
+      </section>
+
+      <section id="public-education" class="public-page hidden">
+        <div class="page-hero page-hero-education" data-media-key="pageHeroEducation">
+          <h2 data-edit-key="pageHeroEducationTitle">Ensino</h2>
+          <p data-edit-key="pageHeroEducationSub">
+            A rotina de ensino combina acolhimento, ludicidade e intencionalidade pedagógica para
+            garantir evolução continua de cada estudante.
+          </p>
+        </div>
+
+        <div class="page-photo-grid">
+          <article class="photo-tile">
+            <img class="photo-media" src="assets/images/site-media-education1-1772647355609-8387.jpg"
+              data-media-key="education1" alt="Crianças em aula com atividades colaborativas" loading="lazy" />
+          </article>
+          <article class="photo-tile">
+            <img class="photo-media" src="assets/images/site-media-education2-1772647369638-2732.jpg"
+              data-media-key="education2" alt="Estudantes em oficina de aprendizagem coletiva" loading="lazy" />
+          </article>
+          <article class="photo-tile">
+            <img class="photo-media" src="assets/images/site-media-education3-1772647417772-8213.jpg"
+              data-media-key="education3" alt="Crianças em experiencia pedagógica em equipe" loading="lazy" />
+          </article>
+        </div>
+
+        <p class="page-intro">
+          A organização pedagógica considera continuidade entre etapas, progressao das aprendizagens e
+          acompanhamento sistematico com devolutivas para as famílias.
+        </p>
+
+        <div class="stage-switch" role="tablist" aria-label="Etapas de ensino">
+          <button class="stage-btn active" data-stage="infantil">Educação Infantil</button>
+          <button class="stage-btn" data-stage="fundamental">Fundamental I</button>
+        </div>
+
+        <div id="stage-infantil" class="stage-panel">
+          <div class="cards-grid">
+            <article class="card">
+              <h4 data-edit-key="txt_0158">Educação Infantil (Maternal I ao Jardim II)</h4>
+              <ul class="list">
+                <li data-edit-key="txt_0159">O cuidar e o educar são indissociáveis. A rotina integra alimentação,
+                  higiene, descanso e aprendizagem guiada pela ludicidade.</li>
+                <li data-edit-key="txt_0157">Na Educação Infantil, a criança é reconhecida como sujeito histórico, de
+                  direitos e protagonista de experiências. Aprende e se desenvolve por meio de interações e brincadeiras
+                  nas 4 horas diárias.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h4>Foco Pedagógico e Campos de Experiência</h4>
+              <ul class="list">
+                <li data-edit-key="txt_0160">Direitos de aprendizagem da BNCC assegurados: Conviver, Brincar,
+                  Participar, Explorar, Expressar e Conhecer-se.</li>
+                <li data-edit-key="txt_0161">Múltiplas linguagens, ambientes elaborados e interações diárias moldam os 5
+                  campos de experiências estruturando o processo formativo.</li>
+                <li>Ambientes intencionalmente organizados (cantinhos/estações).</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h4>Avaliação na Educação Infantil</h4>
+              <p data-edit-key="txt_0164">
+                A avaliação na Educação Infantil é formativa e processual, sem caráter classificatório, sendo baseada na
+                observação sistemática do desenvolvimento diário. Construímos uma robusta documentação pedagógica e
+                elaboramos portfólios, produzindo relatórios bimestrais focados nos avanços da criança.
+              </p>
+              <button class="small-btn" data-public-page="avaliacao" style="margin-top: 15px;">Conhecer Metodologia de
+                Avaliação</button>
+            </article>
+          </div>
+        </div>
+
+        <div id="stage-fundamental" class="stage-panel hidden">
+          <div class="cards-grid">
+            <article class="card">
+              <h4>Ensino Fundamental I (1º ao 5º ano)</h4>
+              <ul class="list">
+                <li data-edit-key="txt_0167">Ensino Fundamental I: Do 1º ao 5º ano o estudante é um sujeito ativo
+                  durante o processo de aprendizagem, com foco em fluência leitora e letramento.</li>
+                <li data-edit-key="txt_0168">Matemática orientada ao raciocínio lógico investigativo e à resolução de
+                  problemas aplicados nas rotinas interdisciplinares.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h4>Educação Cidadã e Componentes</h4>
+              <ul class="list">
+                <li>Projetos integradores valorizando o contexto amazônico local e as potencialidades do território.
+                </li>
+                <li>Estímulo constante do repertório cultural e à cidadania nas aulas diárias.</li>
+                <li data-edit-key="txt_0169">A escola assegura a progressão contínua das habilidades com acompanhamento
+                  constante, diagnósticos de recomposição e ensino explícito.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h4>Avaliação e Recomposição de Aprendizagens</h4>
+              <p data-edit-key="txt_0176">
+                A avaliação no Ensino Fundamental I é estritamente diagnóstica, formativa e paralela. Fundamentada em
+                evidências, a equipe docente utiliza rubricas transparentes, mapeamento de habilidades e intervenções
+                planejadas assegurando reensino estruturado em pequenos grupos.
+              </p>
+              <button class="small-btn" data-public-page="avaliacao" style="margin-top: 15px;">Conhecer Metodologia de
+                Avaliação</button>
+            </article>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; margin-bottom: 20px;">
+          <h4 style="margin-bottom: 12px; font-weight: 500; color: var(--text-color);">A transição entre etapas é feita
+            de forma fluída e acolhedora</h4>
+          <button class="small-btn ghost-btn" data-public-page="transicao">Ler sobre Transição: Infantil →
+            Fundamental</button>
+        </div>
+
+        <h3 class="section-title">Atividades Extracurriculares</h3>
+        <div class="cards-grid compact-grid" style="margin-bottom: 30px;">
+          <article class="card">
+            <img src="assets/images/site-media-login1-1772646777774-9613.jpg" alt="Criança fazendo ballet"
+              style="width: 100%; border-radius: 8px; margin-bottom: 12px; height: 180px; object-fit: cover;" />
+            <h4>Ballet</h4>
+            <p>Desenvolvimento da coordenação motora, flexibilidade e expressao corporal de forma ludica e disciplinada.
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/images/site-media-newsFeatureMain-1772482199923-9902.jpg"
+              alt="Crianças praticando judo no tatame da escola"
+              style="width: 100%; border-radius: 8px; margin-bottom: 12px; height: 180px; object-fit: cover;" />
+            <h4>Judo</h4>
+            <p>Foco no desenvolvimento do equilíbrio fisico e mental, respeito mutuo e autoconfianca nas defesas.</p>
+          </article>
+          <article class="card">
+            <img src="assets/images/site-media-newsItem1-1772482331732-4496.jpg"
+              alt="Crianças interagindo e brincando na piscina"
+              style="width: 100%; border-radius: 8px; margin-bottom: 12px; height: 180px; object-fit: cover;" />
+            <h4>Recreação Aquática</h4>
+            <p>Iniciação e adaptação ao ambiente aquático focada na segurança, saúde e socialização.</p>
+          </article>
+        </div>
+
+        <h3 class="section-title">Apoios para estudantes e famílias</h3>
+        <div class="cards-grid compact-grid">
+          <article class="card">
+            <h4>Inclusão e Acessibilidade</h4>
+            <p>
+              Adaptações razoáveis de tempo, materiais, linguagem e avaliação para garantir participação
+              e aprendizagem de todos.
+            </p>
+          </article>
+          <article class="card">
+            <h4>Apoio para TEA</h4>
+            <p>Rotina estruturada, suportes visuais, estratégias de autorregulação e mediação social.</p>
+          </article>
+          <article class="card">
+            <h4>Apoio para Síndrome de Down</h4>
+            <p>Linguagem objetiva, material concreto, tarefas graduadas e reforço positivo.</p>
+          </article>
+          <article class="card">
+            <h4>Plano Individual quando necessário</h4>
+            <p>Definição de metas e monitoramento em diálogo contínuo com a família.</p>
+          </article>
+        </div>
+        <div style="text-align: center; margin-top: 20px;">
+          <button class="small-btn" data-public-page="inclusao">Ler mais sobre Inclusão PAI/PEI</button>
+        </div>
+
+      </section>
+      <section id="public-convenios" class="public-page hidden">
+        <div class="convenios-hero"
+          style="background: var(--primary); color: white; padding: 60px 20px; text-align: center;">
+          <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Convênios Corporativos</h2>
+          <p style="font-size: 1.125rem; max-width: 600px; margin: 0 auto; line-height: 1.6;">
+            O Centro Educacional Doce Infância mantem parcerias com industrias e empresas para oferecer facilidades de
+            matrícula e benefícios como o Auxilio-Creche aos colaboradores.
+          </p>
+        </div>
+
+        <section class="institution-section">
+          <h3 class="section-title centered">Empresas Parceiras</h3>
+          <p class="page-intro" style="text-align: center;">Colaboradores destas empresas possuem condições e suporte
+            especial para matrícula e documentação de Auxilio-Creche.</p>
+          <div class="partners-grid compact-grid"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-top: 24px;">
+            <article class="card partner-card"
+              style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding: 30px;">
+              <img src="assets/images/partner-honda.jpg" alt="Honda"
+                style="max-height: 50px; opacity: 0.9; margin-bottom: 12px; filter: grayscale(1) contrast(1.2);" />
+              <h4 style="margin:0; color:#123e7d;">Honda</h4>
+            </article>
+            <article class="card partner-card"
+              style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding: 30px;">
+              <img src="assets/images/partner-green.jpg" alt="Green"
+                style="max-height: 50px; opacity: 0.9; margin-bottom: 12px; filter: grayscale(1) contrast(1.2);" />
+              <h4 style="margin:0; color:#123e7d;">Green</h4>
+            </article>
+            <article class="card partner-card"
+              style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding: 30px;">
+              <img src="assets/images/partner-multilaser.jpg" alt="Multilaser"
+                style="max-height: 50px; opacity: 0.9; margin-bottom: 12px; filter: grayscale(1) contrast(1.2);" />
+              <h4 style="margin:0; color:#123e7d;">Multilaser</h4>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-enrollment" style="margin: 40px 0 20px;">
+          <div class="enrollment-content" style="grid-template-columns: 1fr;">
+            <div class="enrollment-copy">
+              <h3>Passo a Passo para Auxilio-Creche</h3>
+              <p>Siga os passos abaixo para realizar a matrícula do seu filho utilizando o beneficio oferecido pela sua
+                empresa.</p>
+
+              <div class="convenios-timeline"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 24px; gap: 24px;">
+                <article class="timeline-item card"
+                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+                  <h4 style="color:#fff;">1. Consulte o seu RH</h4>
+                  <p style="color:#e9f3ff;">Peca orientações ao setor de Recursos Humanos da sua empresa para confirmar
+                    os termos da parceria e os requisitos do auxilio-creche.</p>
+                </article>
+                <article class="timeline-item card"
+                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+                  <h4 style="color:#fff;">2. Realize o Pagamento Inicial</h4>
+                  <p style="color:#e9f3ff;">Efetue o pagamento da primeira mensalidade ou taxa de matrícula diretamente
+                    em nossa secretaria para garantir a vaga.</p>
+                </article>
+                <article class="timeline-item card"
+                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+                  <h4 style="color:#fff;">3. Retire os Documentos</h4>
+                  <p style="color:#e9f3ff;">Apos a confirmação da matrícula, nossa secretaria fornecera o contrato de
+                    prestação de servicos devidamente assinado pela escola.</p>
+                </article>
+                <article class="timeline-item card"
+                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+                  <h4 style="color:#fff;">4. Entregue na Empresa</h4>
+                  <p style="color:#e9f3ff;">Entregue o contrato assinado e o comprovante de pagamento ao RH da sua
+                    empresa para efetivar a solicitação do beneficio e iniciar os repasses.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h4>Precisa de ajuda?</h4>
+            <p>Se tiver alguma dúvida sobre a validade do seu convênio ou queira agendar uma visita para conhecer nossa
+              estrutura antes de iniciar o processo, dirija-se à secretaria da escola.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="public-mural" class="public-page hidden">
+        <div class="mural-hero"
+          style="background: var(--primary); color: white; padding: 60px 20px; text-align: center;">
+          <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Mural da Escola</h2>
+          <p style="font-size: 1.125rem; max-width: 600px; margin: 0 auto; line-height: 1.6;">
+            Acompanhe as fotos e atividades das nossas datas comemorativas e eventos especiais.
+          </p>
+        </div>
+        <section class="institution-section">
+          <div class="mural-layout">
+            <aside class="mural-calendar-wrapper" id="mural-public-calendar">
+              <!-- Rendered via JavaScript -->
+            </aside>
+            <div id="mural-public-grid" class="cards-grid mural-grid">
+              <!-- Rendered via JavaScript -->
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="public-login" class="public-page hidden">
+        <div class="page-hero page-hero-login" data-media-key="pageHeroLogin">
+          <h2 data-edit-key="pageHeroLoginTitle">Login</h2>
+          <p data-edit-key="pageHeroLoginSub">
+            Área segura para pais e administradores com acesso completo a dados escolares, comunicação,
+            documentos e financeiro.
+          </p>
+        </div>
+
+        <div class="login-grid">
+          <div class="stack-grid">
+            <article class="photo-tile login-photo">
+              <img class="photo-media" src="assets/images/site-media-login1-1772646777774-9613.jpg"
+                data-media-key="login1" alt="Crianças em roda de brincadeiras educativas" loading="lazy" />
+              <div class="photo-caption">Portal conectado com a rotina escolar</div>
+            </article>
+
+            <article class="card">
+              <h4>Acessos disponiveis</h4>
+              <ul class="list">
+                <li>Pais e responsáveis: dados escolares, documentos e financeiro</li>
+                <li>Administradores: gestão acadêmica, comunicação e operacao escolar</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h4>O que os pais encontram no portal</h4>
+              <ul class="list">
+                <li>Frequência, recados e observações de aprendizagem</li>
+                <li>Documentos importantes com status e histórico</li>
+                <li>Mensalidades, vencimentos e acompanhamento financeiro</li>
+              </ul>
+            </article>
+          </div>
+
+          <form id="login-form" class="card">
+            <label for="email" style="display:block; margin-bottom:4px; font-weight:600; font-size:0.9rem;">E-mail do
+              responsável</label>
+            <input id="email" type="email" placeholder="responsavel@família.com" required autocomplete="username" />
+
+            <label for="password"
+              style="display:block; margin-bottom:4px; font-weight:600; font-size:0.9rem; margin-top:12px;">Senha de
+              acesso</label>
+            <input id="password" type="password" placeholder="********" required autocomplete="current-password" />
+
+            <button type="submit">Entrar no sistema</button>
+            <p id="login-error" class="error" aria-live="polite"></p>
+          </form>
+        </div>
+
+      </section>
+
+      <!-- 1. Transição por Etapas -->
+      <section id="public-transicao" class="public-page hidden">
+        <div class="page-hero page-hero-transicao" data-media-key="pageHeroTransicao">
+          <h2 data-edit-key="pageHeroTransicaoTitle">Transição por Etapas</h2>
+          <p data-edit-key="pageHeroTransicaoSub">Continuidade pedagógica da Educação Infantil ao 5º ano do Fundamental
+            I.</p>
+        </div>
+
+        <div class="premium-content-block">
+          <p class="premium-page-intro">
+            No Centro Educacional Doce Infância, asseguramos a continuidade pedagógica entre as etapas, garantindo a
+            progressão das aprendizagens sem prejuízo do desenvolvimento socioemocional e do protagonismo dos
+            estudantes.
+          </p>
+
+          <div class="text-image-split">
+            <div>
+              <h3 class="premium-title">Educação Infantil (2 a 5 anos)</h3>
+              <p>A criança é reconhecida como sujeito histórico e de direitos. Aprende e se desenvolve por meio de
+                interações e brincadeiras nas etapas do Maternal I e II, e Jardim I e II. A nossa abordagem metodológica
+                garante
+                experiências que promovem conviver, brincar e explorar, valorizando múltiplas linguagens em ambientes
+                intencionalmente preparados (estações e cantinhos de aprendizagem).</p>
+              <div class="premium-highlight">
+                Garantimos previsibilidade e segurança emocional equilibrando atividades dirigidas e livre exploração.
+              </div>
+            </div>
+            <div class="rounded-image-wrapper">
+              <img src="assets/images/site-media-newsItem2-1772647041038-5192.jpg"
+                alt="Crianças da Educação Infantil brincando" class="cms-img" data-key="teachingInfantil" />
+            </div>
+          </div>
+
+          <div class="text-image-split reverse">
+            <div>
+              <h3 class="premium-title">Ensino Fundamental I (1º ao 5º ano)</h3>
+              <p>Do 1º ao 5º ano, o estudante é o sujeito ativo de seu processo de aprendizagem. Focamos na
+                alfabetização
+                e letramento, raciocínio lógico-matemático e resolução de problemas práticos. O currículo articula
+                projetos integradores, experiências investigativas e oficinas práticas (texto, ciências e cultura
+                digital).</p>
+              <ul class="list" style="margin-top: 15px;">
+                <li><strong>Leitura Diária:</strong> Prática permanente para ampliar repertório com narrativas e
+                  debates.
+                </li>
+                <li><strong>Ensino Explícito:</strong> Instrução direta focada em base conceitual (ortografia e
+                  alfabetização estruturada).</li>
+                <li><strong>Apoio Inclusivo:</strong> Suportes visuais, estruturação de rotina (TEA) e material concreto
+                  e
+                  reforço positivo constante (Síndrome de Down).</li>
+              </ul>
+            </div>
+            <div class="rounded-image-wrapper">
+              <div class="custom-carousel" data-transition="slide" data-autoplay="true" data-interval="4000">
+                <div class="custom-carousel-slides">
+                  <div class="custom-carousel-slide is-active">
+                    <img src="assets/images/site-media-newsItem3-1772647090963-1603.jpg" alt="Trabalho em equipe"
+                      class="cms-img" data-key="teachingFundamental" />
+                  </div>
+                  <div class="custom-carousel-slide">
+                    <img src="assets/images/site-media-structure1-1772646957319-7923.jpg" alt="Atividades"
+                      class="cms-img" data-key="teachingProjects" />
+                  </div>
+                </div>
+                <button class="carousel-control prev" aria-label="Anterior">←</button>
+                <button class="carousel-control next" aria-label="Próximo">→</button>
+                <div class="carousel-dots">
+                  <button class="carousel-dot is-active" aria-label="Slide 1"></button>
+                  <button class="carousel-dot" aria-label="Slide 2"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div id="transicao-custom-blocks" class="page-custom-blocks"></div>
+      </section>
+
+      <!-- 2. Avaliação e Devolutivas -->
+      <section id="public-avaliacao" class="public-page hidden">
+        <div class="page-hero page-hero-avaliacao" data-media-key="pageHeroAvaliacao">
+          <h2 data-edit-key="pageHeroAvaliacaoTitle">Avaliação e Devolutivas</h2>
+          <p data-edit-key="pageHeroAvaliacaoSub">Processo contínuo com registros, orientações e acompanhamento
+            individualizado.</p>
+        </div>
+
+        <div class="premium-content-block">
+          <p class="premium-page-intro">
+            A avaliação da aprendizagem é compreendida como parte integrante do processo educativo, com finalidade
+            diagnóstica, formativa e orientadora do planejamento.
+          </p>
+
+          <div class="text-image-split">
+            <div class="rounded-image-wrapper">
+              <div class="custom-carousel" data-transition="fade" data-autoplay="true" data-interval="3500">
+                <div class="custom-carousel-slides">
+                  <div class="custom-carousel-slide is-active">
+                    <img src="assets/images/site-media-structure2-1772481787161-8901.jpg" alt="Atividade Ludica"
+                      class="cms-img" data-key="pageHeroAvaliacao" />
+                  </div>
+                  <div class="custom-carousel-slide">
+                    <img src="assets/images/site-media-structure3-1772481855404-7319.jpg" alt="Sala de aula"
+                      class="cms-img" data-key="structure1" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 class="premium-title">Educação Infantil: Observação e Registros</h3>
+              <p>A avaliação é formativa, centrada na observação contínua das interações, linguagem, corpo, mundo e
+                autonomia de cada criança. Utilizamos relatórios descritivos bimestrais e portfólios, garantindo que o
+                progresso seja transparente e focado em orientar a família.</p>
+              <div class="premium-highlight">
+                Não há caráter classificatório nem punitivo. Registros como diários de classe, fotos e produções
+                constroem
+                a documentação pedagógica.
+              </div>
+            </div>
+          </div>
+
+          <div class="cards-grid" style="margin-top: 20px;">
+            <article class="shadow-box">
+              <h4>Fundamental I: Diagnóstico e Rubricas</h4>
+              <p>A estrutura de avaliação é guiada por habilidades e objetivos bimestrais. Aplicamos sondagens
+                diagnósticas, tarefas orientadas e projetos monitorados por rubricas claras e listas de verificação,
+                fornecendo feedbacks sistemáticos para melhoria no dia a dia.</p>
+            </article>
+            <article class="shadow-box">
+              <h4>Plano de Intervenção e Recomposição</h4>
+              <p>A recuperação é paralela ao ensino e contínua. Detectada uma lacuna, aplicamos intervenções imediatas
+                (pequenos grupos, tarefas guiadas e adaptação de material) com fluxos padronizados e metas documentadas.
+              </p>
+            </article>
+          </div>
+
+        </div>
+        <div id="avaliacao-custom-blocks" class="page-custom-blocks"></div>
+      </section>
+
+      <!-- 3. Inclusao e Apoios -->
+      <section id="public-inclusao" class="public-page hidden">
+        <div class="page-hero page-hero-inclusão" data-media-key="pageHeroInclusao">
+          <h2 data-edit-key="pageHeroInclusaoTitle">Inclusão e Apoios</h2>
+          <p data-edit-key="pageHeroInclusaoSub">Estratégias para participação de todos, com adaptações pedagógicas
+            quando necessário.</p>
+        </div>
+
+        <div class="premium-content-block">
+          <p class="premium-page-intro">
+            A educação inclusiva constitui princípio transversal do Projeto Político-Pedagógico do Centro Educacional
+            Doce
+            Infância. Asseguramos práticas inclusivas no ensino regular.
+          </p>
+
+          <div class="text-image-split reverse">
+            <div class="rounded-image-wrapper">
+              <div class="custom-carousel" data-transition="film" data-autoplay="true" data-interval="4500">
+                <div class="custom-carousel-slides">
+                  <div class="custom-carousel-slide is-active">
+                    <img src="assets/images/site-media-structure4-1772481898831-4639.jpg" alt="Atividade Cognitiva"
+                      class="cms-img" data-key="pageHeroInclusao" />
+                  </div>
+                  <div class="custom-carousel-slide">
+                    <img src="assets/images/site-media-teachingInfantil-1772676435318-9598.jpg" alt="Apoio Focado"
+                      class="cms-img" data-key="teachingSupport" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 class="premium-title">Acessibilidade e Adaptações Razoáveis</h3>
+              <p>A escola adota uma abordagem centrada em direitos, participação e aprendizagem. Asseguramos adaptações
+                razoáveis e diferenciação pedagógica (ajustes de tempo, linguagem, tarefas) sem redução de expectativas.
+                A
+                eliminação de barreiras atitudinais, comunicacionais, organizacionais e arquitetônicas faz parte da
+                nossa
+                rotina.</p>
+              <div class="premium-highlight">
+                A ausência de laudo não impede a matrícula ou o atendimento. As decisões fundamentam-se em observações e
+                diálogo constante.
+              </div>
+            </div>
+          </div>
+
+          <div class="cards-grid" style="margin-top: 20px;">
+            <article class="shadow-box">
+              <h4>Atenção Específica Integrada</h4>
+              <p>Para estudantes com TEA, priorizamos rotina estruturada, suportes visuais, mediação social e
+                antecipação.
+                Para estudantes com Síndrome de Down, enfatizamos linguagem objetiva, material concreto, instruções
+                passo
+                a passo e reforço positivo para garantir a progressão no ensino regular.</p>
+            </article>
+            <article class="shadow-box">
+              <h4>Plano Educacional Individualizado (PEI/PAI)</h4>
+              <p>Sempre que indicado, formalizamos o PEI/PAI com metas objetivas por habilidades (sociais, cognitivas,
+                autonomia), critérios de acompanhamento claros e devolutivas sistemáticas para garantir a evolução,
+                estabelecendo pactos de apoio reais com a família.</p>
+            </article>
+          </div>
+
+        </div>
+        <div id="inclusão-custom-blocks" class="page-custom-blocks"></div>
+      </section>
+
+      <!-- 4. Comunicação Escola-Família -->
+      <section id="public-comunicacao" class="public-page hidden">
+        <div class="page-hero page-hero-comunicacao" data-media-key="pageHeroComunicacao">
+          <h2 data-edit-key="pageHeroComunicacaoTitle">Comunicação Escola-Família</h2>
+          <p data-edit-key="pageHeroComunicacaoSub">Agenda, reuniões, plantões e atendimento agendado com registro de
+            encaminhamentos.</p>
+        </div>
+
+        <div class="premium-content-block">
+          <p class="premium-page-intro">
+            A relação escola-família-comunidade é eixo estruturante. A parceria com as famílias é condição para o
+            desenvolvimento integral, a permanência com qualidade e a prevenção de riscos.
+          </p>
+
+          <div class="text-image-split">
+            <div>
+              <h3 class="premium-title">Participação Efetiva e Corresponsabilidade</h3>
+              <p>A escola estabelece rotinas de comunicação e acolhida assegurando transparência. Acreditamos na
+                corresponsabilidade: o acompanhamento familiar da frequência, do dever de casa e do comportamento é
+                essencial para o sucesso.</p>
+              <br />
+              <ul class="list" style="margin-bottom: 20px;">
+                <li><strong>Informação Diária:</strong> Agenda e portal com a rotina e as necessidades das crianças.
+                </li>
+                <li><strong>Devolutivas:</strong> Reuniões bimestrais focadas no desenvolvimento e plantões pedagógicos
+                  agendados.</li>
+                <li><strong>Cultura de Paz:</strong> Diálogo aberto para mediação de conflitos e escuta ativa,
+                  rejeitando
+                  atitudes punitivas ou de exclusão.</li>
+              </ul>
+            </div>
+            <div class="rounded-image-wrapper">
+              <div class="custom-carousel" data-transition="zoom" data-autoplay="true" data-interval="5000">
+                <div class="custom-carousel-slides">
+                  <div class="custom-carousel-slide is-active">
+                    <img src="assets/images/site-media-teachingFundamental-1772659984727-4079.jpg" alt="Comunicação"
+                      class="cms-img" data-key="pageHeroComunicacao" />
+                  </div>
+                  <div class="custom-carousel-slide">
+                    <img src="assets/images/site-media-teachingProjects-1772676484822-7611.jpg" alt="Participação"
+                      class="cms-img" data-key="contact1" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div id="comunicacao-custom-blocks" class="page-custom-blocks"></div>
+      </section>
+
+      <!-- 5. Portal da Família -->
+      <section id="public-portal" class="public-page hidden">
+        <div class="page-hero page-hero-portal" data-media-key="pageHeroPortal">
+          <h2 data-edit-key="pageHeroPortalTitle">Portal da Família</h2>
+          <p data-edit-key="pageHeroPortalSub">Acesso a notas descritivas, recados, documentos e situação financeira dos
+            filhos.</p>
+        </div>
+
+        <div class="premium-content-block">
+          <p class="premium-page-intro">
+            Nossa plataforma digital exclusiva concentra todas as informações vitais e o dia a dia escolar em um só
+            lugar.
+            A transparência e o acompanhamento pedagógico são fundamentais.
+          </p>
+
+          <div class="text-image-split reverse">
+            <div class="rounded-image-wrapper">
+              <div class="custom-carousel" data-transition="seamless" data-autoplay="true" data-interval="4000">
+                <div class="custom-carousel-slides">
+                  <div class="custom-carousel-slide is-active">
+                    <img src="assets/images/site-media-teachingSupport-1772676503239-1528.jpg" alt="Portal Online"
+                      class="cms-img" data-key="pageHeroPortal" />
+                  </div>
+                  <div class="custom-carousel-slide">
+                    <img src="assets/images/site-media-homeRibbon1-1772481944531-1459.jpg" alt="Sistemas"
+                      class="cms-img" data-key="newsFeatureMain" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 class="premium-title">Acesso Descomplicado</h3>
+              <p>Os pais e responsáveis têm um ambiente centralizado para acompanhar desde a parte pedagógica, como os
+                boletins e portfólios, até as emissões de faturas mensais, relatórios e boletos com criptografia e
+                segurança de ponta a ponta.</p>
+              <div class="premium-highlight">
+                Garantia de segurança digital para dados individuais dos alunos e proteção LGPD.
+              </div>
+              <button class="small-btn" data-public-page="login" style="margin-top: 15px;">Acessar Portal da
+                Família</button>
+            </div>
+          </div>
+
+        </div>
+        <div id="portal-custom-blocks" class="page-custom-blocks"></div>
+      </section>
+
+      <!-- 6. Segurança e Bem-estar -->
+      <section id="public-seguranca" class="public-page hidden">
+        <div class="page-hero page-hero-segurança" data-media-key="pageHeroSeguranca">
+          <h2 data-edit-key="pageHeroSegurancaTitle">Segurança e Bem-Estar</h2>
+          <p data-edit-key="pageHeroSegurancaSub">Protocolos de entrada/saída, primeiros cuidados e comunicação imediata
+            em intercorrências.</p>
+        </div>
+
+        <div class="premium-content-block">
+          <p class="premium-page-intro">
+            O bem-estar e a segurança são condições básicas para aprender. Controle de acesso, prevenção de acidentes e
+            higiene integrados a propostas intencionais.
+          </p>
+
+          <div class="text-image-split">
+            <div>
+              <h3 class="premium-title">Ambientes e Protocolos Rígidos</h3>
+              <p>O Centro Educacional Doce Infância assegura a proteção e a segurança física das crianças monitorando
+                rigorosamente as entradas e saídas (catracas e verificação visual). Desenvolvemos campanhas de prevenção
+                a
+                violências, cultura de paz e mediação conforme o Estatuto da Criança e do Adolescente (ECA).</p>
+            </div>
+            <div class="rounded-image-wrapper">
+              <div class="custom-carousel" data-transition="slide" data-autoplay="true" data-interval="4000">
+                <div class="custom-carousel-slides">
+                  <div class="custom-carousel-slide is-active">
+                    <img src="assets/images/site-media-homeRibbon2-1772481978232-2378.jpg" alt="Segurança"
+                      class="cms-img" data-key="pageHeroSeguranca" />
+                  </div>
+                  <div class="custom-carousel-slide">
+                    <img src="assets/images/site-media-homeRibbon3-1772482028338-9637.jpg" alt="Espaços Integrados"
+                      class="cms-img" data-key="structure1" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cards-grid" style="margin-top: 20px;">
+            <article class="shadow-box">
+              <h4>Rotina Alimentar e de Saúde</h4>
+              <p>Mantemos protocolos claros para controle de alimentação, restrições alimentares e medicação com
+                receita.
+                O contato rápido com a família é diretriz básica para qualquer intercorrência de saúde ou pequenas
+                urgências, com relatórios repassados na saída.</p>
+            </article>
+            <article class="shadow-box">
+              <h4>Higiene e Plano de Prevenção</h4>
+              <p>Nossa infraestrutura, incluindo as salas de estimulação, parque e sanitários infantis, passa por
+                inspeções de higiene diárias. Realizamos simulações contra situações de emergência (como incêndio)
+                treinando não apenas os professores mas também as crianças, visando a segurança proativa.</p>
+            </article>
+          </div>
+
+        </div>
+        <div id="segurança-custom-blocks" class="page-custom-blocks"></div>
+      </section>
+
+    </section>
+    <section id="app-view" class="app hidden">
+      <header class="topbar">
+        <div>
+          <h2 id="welcome-title">Painel da família</h2>
+          <p id="welcome-subtitle"></p>
+        </div>
+        <div class="topbar-actions">
+          <button id="open-site-editor-btn" class="ghost-btn admin-only hidden">Editar site</button>
+          <button id="logout-btn" class="ghost-btn">Sair</button>
+        </div>
+      </header>
+      <p id="app-feedback" class="status hidden" aria-live="polite"></p>
+
+      <div class="content-grid">
+        <aside class="sidebar">
+          <button class="tab-btn active" data-tab="overview">Visao geral</button>
+          <button class="tab-btn" data-tab="students">Dados escolares</button>
+          <button class="tab-btn" data-tab="documents">Documentação</button>
+          <button class="tab-btn" data-tab="finance">Financeiro</button>
+          <button class="tab-btn" data-tab="announcements">Recados</button>
+          <button class="tab-btn" data-tab="mural">Mural</button>
+          <button class="tab-btn" data-tab="chat">Mensagens</button>
+          <button class="tab-btn admin-only" data-tab="admin">Gestão (Admin)</button>
+        </aside>
+
+        <section class="panel">
+          <div id="tab-overview" class="tab-pane"></div>
+          <div id="tab-students" class="tab-pane hidden"></div>
+          <div id="tab-documents" class="tab-pane hidden"></div>
+          <div id="tab-finance" class="tab-pane hidden"></div>
+          <div id="tab-announcements" class="tab-pane hidden"></div>
+          <div id="tab-mural" class="tab-pane hidden"></div>
+          <div id="tab-chat" class="tab-pane chat-pane hidden"></div>
+          <div id="tab-admin" class="tab-pane hidden"></div>
+        </section>
+      </div>
+    </section>
+    <!-- Word-like inline floating text editor (replaces modal popup) -->
+    <div id="floating-text-editor" class="floating-text-editor hidden" role="dialog" aria-label="Editor de texto">
+      <div id="floating-text-toolbar" class="floating-text-toolbar">
+        <!-- The Quill toolbar is injected here by JS -->
+      </div>
+      <div id="floating-text-editor-content" class="floating-text-editor-content">
+        <div id="quill-editor"></div>
+      </div>
+      <div class="floating-text-editor-actions">
+        <button id="close-rich-text-btn" class="ghost-btn floating-text-cancel">✕ Cancelar</button>
+        <button id="apply-rich-text-btn" class="floating-text-apply">✓ Aplicar</button>
+      </div>
+    </div>
+    <!-- Hidden: preserved for backward-compatibility references -->
+    <div id="rich-text-editor-modal" class="hidden" aria-hidden="true"></div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5592994137068" target="_blank" class="floating-whatsapp-btn"
+      aria-label="Fale conosco no WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+    </a>
+
+
+
+
+
+    <div id="inline-media-editor" class="inline-media-editor hidden" role="dialog" aria-modal="true"
+      aria-label="Gerenciador de imagens">
+      <div class="inline-media-card">
+        <h4>Trocar imagem do site</h4>
+        <p class="admin-meta">Selecione a área, cole uma URL da internet ou envie imagem do computador.</p>
+
+        <label for="inline-media-key">Área da imagem</label>
+        <select id="inline-media-key"></select>
+
+        <div class="inline-media-preview-wrap">
+          <img id="inline-media-preview" class="inline-media-preview" alt="Pre-visualizacao da imagem selecionada" />
+        </div>
+
+        <label for="inline-media-url">URL da internet ou caminho interno</label>
+        <input id="inline-media-url" type="text" placeholder="https://... ou assets/images/foto.jpg" />
+        <div class="inline-media-actions">
+          <button type="button" class="small-btn" data-inline-media-action="apply-url">Usar URL</button>
+        </div>
+
+        <label for="inline-media-file">Arquivo do computador</label>
+        <input id="inline-media-file" type="file" accept="image/jpeg,image/png,image/webp,image/gif" />
+        <div class="inline-media-actions">
+          <button type="button" class="small-btn" data-inline-media-action="apply-file">Enviar arquivo</button>
+          <button type="button" class="small-btn ghost-btn" data-inline-media-action="reset">Restaurar padrão</button>
+          <button type="button" class="small-btn ghost-btn" data-inline-media-action="close">Fechar</button>
+        </div>
+        <p id="inline-media-feedback" class="admin-meta" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <!-- Modal para trocar qualquer imagem clicada em modo edição -->
+    <div id="image-click-editor" class="inline-media-editor hidden" role="dialog" aria-modal="true"
+      aria-label="Trocar imagem">
+      <div class="inline-media-card">
+        <h4>✏️ Trocar imagem</h4>
+        <p class="admin-meta">Cole uma URL ou envie uma imagem do computador para substituir.</p>
+
+        <div class="inline-media-preview-wrap">
+          <img id="image-click-preview" class="inline-media-preview" alt="Imagem atual" />
+        </div>
+
+        <label for="image-click-url">URL da internet</label>
+        <input id="image-click-url" type="text" placeholder="https://... ou assets/images/foto.jpg" />
+        <div class="inline-media-actions">
+          <button type="button" class="small-btn" id="image-click-apply-url">Usar URL</button>
+        </div>
+
+        <label for="image-click-file">Arquivo do computador</label>
+        <input id="image-click-file" type="file" accept="image/jpeg,image/png,image/webp,image/gif" />
+        <div class="inline-media-actions">
+          <button type="button" class="small-btn" id="image-click-apply-file">Enviar arquivo</button>
+          <button type="button" class="small-btn ghost-btn" id="image-click-delete">Remover imagem</button>
+          <button type="button" class="small-btn ghost-btn" id="image-click-close">Fechar</button>
+        </div>
+        <p id="image-click-feedback" class="admin-meta" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div id="inline-block-editor" class="inline-block-editor hidden" role="dialog" aria-modal="true"
+      aria-label="Editor de bloco">
+      <div class="inline-block-card">
+        <div class="inline-block-header">
+          <h4 id="inline-block-title">Configurar bloco</h4>
+          <button type="button" class="small-btn ghost-btn" data-inline-block-action="close">Fechar</button>
+        </div>
+        <p id="inline-block-meta" class="admin-meta">Edite os campos e salve para aplicar no site.</p>
+
+        <div class="inline-block-layout">
+          <form id="inline-block-form" class="inline-block-form">
+            <div id="inline-block-fields" class="inline-block-fields"></div>
+            <div class="inline-block-actions">
+              <button type="submit" class="small-btn">Salvar bloco</button>
+              <button type="button" class="small-btn ghost-btn" data-inline-block-action="cancel">Cancelar</button>
+            </div>
+            <p id="inline-block-feedback" class="admin-meta" aria-live="polite"></p>
+          </form>
+
+          <article class="inline-block-preview-card">
+            <h5>Pre-visualizacao</h5>
+            <div id="inline-block-preview" class="inline-block-preview"></div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <aside id="inline-builder-panel" class="inline-builder-panel hidden" aria-label="Painel de edição">
+
+      <!-- Unified Editor Toolbar -->
+      <div id="inline-editor-toolbar" class="inline-editor-toolbar flex-toolbar" aria-live="polite">
+        <span id="inline-editor-status" class="inline-editor-status"></span>
+        <div class="inline-editor-actions" style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 5px;">
+          <button type="button" class="edit-tool-btn" data-inline-editor-action="toggle" title="Ativar edição"
+            aria-label="Ativar edição">
+            <span data-inline-action-icon="toggle" aria-hidden="true">✏️</span>
+            <span class="edit-tool-label" data-inline-action-label="toggle">Editar</span>
+          </button>
+          <button type="button" class="edit-tool-btn" data-inline-editor-action="media" title="Gerenciar imagens"
+            aria-label="Gerenciar imagens">
+            <span aria-hidden="true">🖼️</span>
+            <span class="edit-tool-label">Imagens</span>
+          </button>
+          <button type="button" class="edit-tool-btn edit-tool-save" data-inline-editor-action="save"
+            title="Publicar alterações" aria-label="Publicar alterações">
+            <span aria-hidden="true">✓</span>
+            <span class="edit-tool-label">Salvar</span>
+          </button>
+          <button type="button" class="edit-tool-btn edit-tool-cancel" data-inline-editor-action="cancel"
+            title="Cancelar" aria-label="Cancelar">
+            <span aria-hidden="true">✕</span>
+            <span class="edit-tool-label">Cancelar</span>
+          </button>
+          <button type="button" class="edit-tool-btn" data-inline-editor-action="back"
+            title="Voltar ao painel do sistema" aria-label="Voltar ao painel do sistema">
+            <span aria-hidden="true">←</span>
+            <span class="edit-tool-label">Painel</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="inline-builder-tabs">
+        <button type="button" class="inline-builder-tab active" data-inline-builder-tab="insert">Inserir</button>
+        <button type="button" class="inline-builder-tab" data-inline-builder-tab="pages">Páginas</button>
+        <button type="button" class="inline-builder-tab" data-inline-builder-tab="themes">Temas</button>
+      </div>
+
+      <div class="inline-builder-content" data-inline-builder-pane="insert">
+        <div class="inline-builder-pane-head">
+          <h5>Inserir</h5>
+          <p>Adicione novos blocos na página atual com um clique.</p>
+        </div>
+
+        <div class="inline-builder-grid inline-builder-primary-grid">
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="text">
+            <span class="inline-builder-item-icon">Tt</span>
+            <span class="inline-builder-item-copy">
+              <strong>Caixa de texto</strong>
+              <small>Titulos, paragrafos e listas.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature"
+            data-inline-editor-action="media">
+            <span class="inline-builder-item-icon">IMG</span>
+            <span class="inline-builder-item-copy">
+              <strong>Imagens</strong>
+              <small>Internet ou computador.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="embed">
+            <span class="inline-builder-item-icon">&lt;/&gt;</span>
+            <span class="inline-builder-item-copy">
+              <strong>Embed</strong>
+              <small>Conteúdo externo incorporado.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="drive">
+            <span class="inline-builder-item-icon">DRV</span>
+            <span class="inline-builder-item-copy">
+              <strong>Drive</strong>
+              <small>Arquivos e pastas compartilhadas.</small>
+            </span>
+          </button>
+        </div>
+
+        <h5 class="inline-builder-heading">Blocos de conteúdo</h5>
+        <div class="inline-builder-grid inline-builder-primary-grid">
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="columns2">
+            <span class="inline-builder-item-icon">⬛⬛</span>
+            <span class="inline-builder-item-copy">
+              <strong>Imagem + texto</strong>
+              <small>Duas colunas: midia e conteúdo.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="columns2">
+            <span class="inline-builder-item-icon">▪▪</span>
+            <span class="inline-builder-item-copy">
+              <strong>2 Colunas</strong>
+              <small>Dois blocos lado a lado.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="image">
+            <span class="inline-builder-item-icon">IMG</span>
+            <span class="inline-builder-item-copy">
+              <strong>Destaque</strong>
+              <small>Imagem em destaque com legenda.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="columns3">
+            <span class="inline-builder-item-icon">|||</span>
+            <span class="inline-builder-item-copy">
+              <strong>3 Colunas</strong>
+              <small>Tres cards lado a lado.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="carousel">
+            <span class="inline-builder-item-icon">◁▷</span>
+            <span class="inline-builder-item-copy">
+              <strong>Carrossel</strong>
+              <small>Galeria de imagens deslizante.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="button">
+            <span class="inline-builder-item-icon">BTN</span>
+            <span class="inline-builder-item-copy">
+              <strong>Botao CTA</strong>
+              <small>Chamada para ação destacada.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="cta-banner">
+            <span class="inline-builder-item-icon">CTA</span>
+            <span class="inline-builder-item-copy">
+              <strong>Banner Destaque</strong>
+              <small>Faixa de chamada visível.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="pricing">
+            <span class="inline-builder-item-icon">R$</span>
+            <span class="inline-builder-item-copy">
+              <strong>Planos / Valores</strong>
+              <small>Tabela de precos e planos.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature"
+            data-insert-block="testimonials">
+            <span class="inline-builder-item-icon">""</span>
+            <span class="inline-builder-item-copy">
+              <strong>Depoimentos</strong>
+              <small>Avaliações e comentários.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="collapsible">
+            <span class="inline-builder-item-icon">FAQ</span>
+            <span class="inline-builder-item-copy">
+              <strong>Grupo retratil</strong>
+              <small>Perguntas e respostas dobráveis.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="divider">
+            <span class="inline-builder-item-icon">—</span>
+            <span class="inline-builder-item-copy">
+              <strong>Divisor</strong>
+              <small>Linha separadora de seções.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="spacer">
+            <span class="inline-builder-item-icon">SPC</span>
+            <span class="inline-builder-item-copy">
+              <strong>Espacador</strong>
+              <small>Espaço em branco ajustavel.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="toc">
+            <span class="inline-builder-item-icon">TOC</span>
+            <span class="inline-builder-item-copy">
+              <strong>Sumario</strong>
+              <small>Indice de sessoes da página.</small>
+            </span>
+          </button>
+          <button type="button" class="inline-builder-item inline-builder-item-feature" data-insert-block="placeholder">
+            <span class="inline-builder-item-icon">PH</span>
+            <span class="inline-builder-item-copy">
+              <strong>Placeholder</strong>
+              <small>Espaço reservado para conteúdo.</small>
+            </span>
+          </button>
+        </div>
+
+      </div>
+
+      <div class="inline-builder-content hidden" data-inline-builder-pane="pages">
+        <h5>Navegação rápida</h5>
+        <div class="inline-builder-list">
+          <button type="button" class="inline-builder-item" data-inline-page="home">Inicio</button>
+          <button type="button" class="inline-builder-item" data-inline-page="institution">Instituição</button>
+          <button type="button" class="inline-builder-item" data-inline-page="education">Ensino</button>
+          <button type="button" class="inline-builder-item" data-inline-page="convênios">Convênios</button>
+          <button type="button" class="inline-builder-item" data-inline-page="contact">Contato</button>
+          <button type="button" class="inline-builder-item" data-inline-page="login">Login</button>
+        </div>
+      </div>
+
+      <div class="inline-builder-content hidden" data-inline-builder-pane="themes">
+        <h5>Temas rápidos</h5>
+        <div class="inline-builder-list">
+          <button type="button" class="inline-builder-item" data-theme-preset="blue">Premium Azul</button>
+          <button type="button" class="inline-builder-item" data-theme-preset="turquoise">Azul Turquesa</button>
+          <button type="button" class="inline-builder-item" data-theme-preset="gold">Azul Dourado</button>
+        </div>
+      </div>
+    </aside>
+</body>
+
+</html>

@@ -1,0 +1,720 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-23T18:22:42.937Z",
+  "updatedAt": "2026-03-11T23:32:56.192Z",
+  "users": [
+    {
+      "id": "u1",
+      "role": "parent",
+      "name": "Ana Beatriz",
+      "email": "ana@familia.com",
+      "studentIds": [
+        "s2",
+        "s5"
+      ],
+      "passwordHash": "6fad73bfbc12ff78bbb9146d979258db523f24e6e460e9be72d43d0f1f7f5b79a4424098bbe7451d51f3ce489bd406807a26468e90a2b499cbfa9cfcdae9daf1",
+      "passwordSalt": "e06f7dae25d274ad0cefa3c9590edb38"
+    },
+    {
+      "id": "u2",
+      "role": "parent",
+      "name": "Marcos Lima",
+      "email": "marcos@familia.com",
+      "studentIds": [
+        "s4"
+      ],
+      "passwordHash": "0e8e8c57fbf2792857257922ac075ee8d122ef6ab0a6441ad437ba77b4610c4d9c3b624446c2f6522acb2ef5484e789f6e4be3401f402973a56d3c23531981fe",
+      "passwordSalt": "42c9520116da96047802819ac4564fdf"
+    },
+    {
+      "id": "u3",
+      "role": "parent",
+      "name": "Carla Souza",
+      "email": "carla@familia.com",
+      "studentIds": [
+        "s8",
+        "s9"
+      ],
+      "passwordHash": "fbbef88e91f8cf099bd87a9873db98d2dd0a4667c8f29dbb181c2adebd4f9299a26957c38d5858f9b5a0a9cef67217d5a194d337dcc5e7e92a659e54a133db6f",
+      "passwordSalt": "fd48f5cec971ffb4660a189dd086dbb5"
+    },
+    {
+      "id": "u4",
+      "role": "admin",
+      "name": "Coordenacao",
+      "email": "admin@doceinfancia.com",
+      "studentIds": [],
+      "passwordHash": "baa9bd5f77563151e65c79a2a598f96022c62dc22f57331da57b5c318e79c56739d0900ac9f83adf632bbcfe77d3e299bfdc8401162e8528134ccccdf6928b98",
+      "passwordSalt": "f8dbe84ec1020c6765c4feafc1348b84"
+    },
+    {
+      "id": "u1772218728418213",
+      "role": "parent",
+      "name": "Joao Silva",
+      "email": "joao@exemplo.com",
+      "studentIds": [],
+      "passwordHash": "fa6495f66d1b31a60323a6d58d12dc83f0297015afe377a8dba3ed7badcb6c67c8c39a1068b11a12dda6a05512db687bc43581b7ca5e2932a1b7f4d90c1ddba1",
+      "passwordSalt": "209365365d72f66fe2584e2b85f9e0cf"
+    },
+    {
+      "id": "u1772227981890660",
+      "role": "parent",
+      "name": "Jarsson",
+      "email": "jarsson_retornadfo@hotmail.com",
+      "studentIds": [],
+      "passwordHash": "d1a78263b860345c88d8c0aac6bff4558f8f2c4ee783eac07764c4b80797b6bdc818f5f03743d9b147f4265daa5bf25ada2dedfe041dc21f3af22424d6aa7ae4",
+      "passwordSalt": "ef05a23cf82b372d8d9390e2797fd285"
+    },
+    {
+      "id": "u1772230206488968",
+      "role": "parent",
+      "name": "Maria Souza",
+      "email": "maria.test@exemplo.com",
+      "studentIds": [],
+      "passwordHash": "fce3086b3e316cc61d2b469be0026eaf08c155356b4675b4a5e57b38a4723b5978a7dffbeab8217f15d2feaa2917f901a76a6dfc3b088ba653e837770128e182",
+      "passwordSalt": "4aa9a92b3e2c631459fea8ab1b7aedd7"
+    },
+    {
+      "id": "u177224086366131",
+      "role": "parent",
+      "name": "Jarsson",
+      "email": "jarsson_retornado@hotmail.com",
+      "studentIds": [
+        "s2"
+      ],
+      "passwordHash": "7d66e99371d480c4ed0e2d080f81f1f950c233f7d66793a0823782910c8147e6a20b6f9ebf0c040c501e5f1460722e5e6ea170dca197dd5ceb3d5322fecdbc74",
+      "passwordSalt": "c614743e31a221dc6a906493bc1b08d1"
+    },
+    {
+      "id": "u1772589278423336",
+      "role": "parent",
+      "name": "Gisele",
+      "email": "giseleleite.gl21@gmail.com",
+      "studentIds": [
+        "s1"
+      ],
+      "passwordHash": "a9185d9249597df7997f4650ca6d156c8a9383b1e71f142d67f98913deec4dfd8aafa432d9205dd93a14c79b4f0c63ad796f02cef9895a04adb0d5dd64dba44a",
+      "passwordSalt": "bb373a41b331cf37db29e4c6c6955d87"
+    }
+  ],
+  "students": [
+    {
+      "id": "s1",
+      "name": "Helena Rocha",
+      "age": 2,
+      "segment": "infantil",
+      "series": "Infantil 2 anos",
+      "className": "G2 Manha",
+      "teacher": "Prof. Luana",
+      "attendance": 96,
+      "evaluations": [
+        "Adaptacao social excelente",
+        "Coordenacao motora em evolucao"
+      ],
+      "notes": "Participa bem das atividades sensoriais."
+    },
+    {
+      "id": "s2",
+      "name": "Miguel Beatriz",
+      "age": 3,
+      "segment": "infantil",
+      "series": "Infantil 3 anos",
+      "className": "G3 Manha",
+      "teacher": "Prof. Silvia",
+      "attendance": 94,
+      "evaluations": [
+        "Boa interacao em roda",
+        "Reconhece cores principais"
+      ],
+      "notes": "Avanco consistente de linguagem."
+    },
+    {
+      "id": "s3",
+      "name": "Livia Santos",
+      "age": 4,
+      "segment": "infantil",
+      "series": "Infantil 4 anos",
+      "className": "G4 Tarde",
+      "teacher": "Prof. Leticia",
+      "attendance": 98,
+      "evaluations": [
+        "Excelente autonomia",
+        "Iniciacao em pre-escrita"
+      ],
+      "notes": "Demonstra curiosidade e lideranca positiva."
+    },
+    {
+      "id": "s4",
+      "name": "Arthur Lima",
+      "age": 5,
+      "segment": "infantil",
+      "series": "Infantil 5 anos",
+      "className": "G5 Manha",
+      "teacher": "Prof. Renata",
+      "attendance": 92,
+      "evaluations": [
+        "Leitura de silabas iniciais",
+        "Otima colaboracao em grupo"
+      ],
+      "notes": "Pronto para transicao ao Fundamental I."
+    },
+    {
+      "id": "s5",
+      "name": "Clara Beatriz",
+      "age": 6,
+      "segment": "fundamental",
+      "series": "1o ano",
+      "className": "Fund I-A",
+      "teacher": "Prof. Mariana",
+      "attendance": 95,
+      "evaluations": [
+        "Leitura inicial consolidada",
+        "Boa evolucao em matematica"
+      ],
+      "notes": "Precisa reforcar rotina de tarefas de casa."
+    },
+    {
+      "id": "s6",
+      "name": "Joao Pedro",
+      "age": 7,
+      "segment": "fundamental",
+      "series": "2o ano",
+      "className": "Fund I-B",
+      "teacher": "Prof. Bianca",
+      "attendance": 97,
+      "evaluations": [
+        "Interpretacao de texto acima da media",
+        "Calculo mental consistente"
+      ],
+      "notes": "Participa ativamente dos projetos."
+    },
+    {
+      "id": "s7",
+      "name": "Sofia Mendes",
+      "age": 8,
+      "segment": "fundamental",
+      "series": "3o ano",
+      "className": "Fund I-C",
+      "teacher": "Prof. Paula",
+      "attendance": 91,
+      "evaluations": [
+        "Bom desempenho em ciencias",
+        "Necessita foco em ortografia"
+      ],
+      "notes": "Recomendado reforco de escrita 2x/semana."
+    },
+    {
+      "id": "s8",
+      "name": "Gabriel Souza",
+      "age": 9,
+      "segment": "fundamental",
+      "series": "4o ano",
+      "className": "Fund I-D",
+      "teacher": "Prof. Talita",
+      "attendance": 90,
+      "evaluations": [
+        "Excelente resolucao de problemas",
+        "Leitura fluente"
+      ],
+      "notes": "Acompanhamento de rotina para evitar faltas."
+    },
+    {
+      "id": "s9",
+      "name": "Isabela Souza",
+      "age": 10,
+      "segment": "fundamental",
+      "series": "5o ano",
+      "className": "Fund I-E",
+      "teacher": "Prof. Fernanda",
+      "attendance": 96,
+      "evaluations": [
+        "Desempenho forte em producao textual",
+        "Otimo raciocinio logico"
+      ],
+      "notes": "Preparacao para Fundamental II em andamento."
+    },
+    {
+      "id": "s1771875071935789",
+      "name": "Jarsson Fernandes",
+      "age": 11,
+      "segment": "fundamental",
+      "series": "5° serie",
+      "className": "1",
+      "teacher": "Gisele Leite",
+      "attendance": 100,
+      "evaluations": [
+        "Cadastro inicial"
+      ],
+      "notes": "Aluno cadastrado recentemente."
+    }
+  ],
+  "documents": [
+    {
+      "id": "d1",
+      "studentId": "s2",
+      "title": "Certidao de nascimento",
+      "status": "Aprovado",
+      "updatedAt": "2026-02-10"
+    },
+    {
+      "id": "d2",
+      "studentId": "s2",
+      "title": "Comprovante de vacinacao",
+      "status": "Em analise",
+      "updatedAt": "2026-02-14"
+    },
+    {
+      "id": "d3",
+      "studentId": "s4",
+      "title": "Contrato escolar",
+      "status": "Aprovado",
+      "updatedAt": "2026-02-08"
+    },
+    {
+      "id": "d4",
+      "studentId": "s5",
+      "title": "Boletim 1o bimestre",
+      "status": "Disponivel",
+      "updatedAt": "2026-02-15"
+    },
+    {
+      "id": "d5",
+      "studentId": "s8",
+      "title": "Boletim 1o bimestre",
+      "status": "Disponivel",
+      "updatedAt": "2026-02-16"
+    },
+    {
+      "id": "d6",
+      "studentId": "s9",
+      "title": "Autorizacao de passeio",
+      "status": "Pendente",
+      "updatedAt": "2026-02-18"
+    },
+    {
+      "id": "d1771885024995582",
+      "studentId": "s1771875071935789",
+      "title": "boleto",
+      "status": "Aprovado",
+      "updatedAt": "2026-02-23"
+    },
+    {
+      "id": "d1772256749807735",
+      "studentId": "s1771875071935789",
+      "title": "Ferias",
+      "status": "Pendente",
+      "updatedAt": "2026-02-28"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "f1",
+      "studentId": "s2",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 820,
+      "status": "Pago"
+    },
+    {
+      "id": "f2",
+      "studentId": "s5",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 920,
+      "status": "Pendente"
+    },
+    {
+      "id": "f3",
+      "studentId": "s4",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 860,
+      "status": "Pago"
+    },
+    {
+      "id": "f4",
+      "studentId": "s8",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 980,
+      "status": "Pago"
+    },
+    {
+      "id": "f5",
+      "studentId": "s9",
+      "description": "Material didatico 2026",
+      "dueDate": "2026-03-05",
+      "amount": 450,
+      "status": "Pendente"
+    },
+    {
+      "id": "f1772256115921451",
+      "studentId": "s1771875071935789",
+      "description": "Fardamento",
+      "dueDate": "2026-02-28",
+      "amount": 200,
+      "status": "Pendente"
+    },
+    {
+      "id": "f1772256404178916",
+      "studentId": "s2",
+      "description": "Fev/Mensalidade",
+      "dueDate": "2026-02-28",
+      "amount": 500,
+      "status": "Pago"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Reuniao de pais",
+      "message": "Reuniao geral na sexta-feira as 18h no auditorio.",
+      "target": "all",
+      "createdAt": "2026-02-20"
+    },
+    {
+      "id": "a2",
+      "title": "Projeto Sensorial",
+      "message": "Turmas do Infantil participarao da semana sensorial.",
+      "target": "infantil",
+      "createdAt": "2026-02-17"
+    },
+    {
+      "id": "a3",
+      "title": "Feira de Ciencias",
+      "message": "Fundamental I apresentara projetos no dia 28/02.",
+      "target": "fundamental",
+      "createdAt": "2026-02-19"
+    }
+  ],
+  "siteContent": {
+    "homeCards": [
+      {
+        "id": "hc1",
+        "title": "Test",
+        "description": "Test",
+        "linkPage": "login"
+      },
+      {
+        "id": "hc2",
+        "title": "Test",
+        "description": "Test",
+        "linkPage": "login"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "fq1",
+        "question": "Q",
+        "answer": "A"
+      }
+    ],
+    "texts": {
+      "txt_0001": "<p><strong>Atendimento:</strong> (92) 99413 - 7068</p>",
+      "txt_0002": "Matriculas abertas",
+      "txt_0003": "Centro Educacional Doce Infancia",
+      "txt_0004": "Formacao integral com acolhimento, excelencia e parceria com as familias.",
+      "txt_0005": "Centro Educacional Doce Infancia",
+      "txt_0006": "Pequenos passos, grandes conquistas.",
+      "txt_0007": "Portal completo para pais: desempenho escolar, documentos, financeiro e comunicacao da escola em um so lugar.",
+      "txt_0008": "Educacao Infantil 2 a 5 anos",
+      "txt_0009": "Fundamental I 1o ao 5o ano",
+      "txt_0010": "Turnos: 07h-11h e 13h-17h",
+      "txt_0011": "Rotina da familia",
+      "txt_0012": "Transparencia diaria no desenvolvimento dos filhos.",
+      "txt_0013": "Acompanhe frequencia, devolutivas pedagogicas e atividades da turma com notificacoes organizadas por etapa de ensino.",
+      "txt_0014": "Comunicados oficiais centralizados",
+      "txt_0015": "Historico de documentos e aprovacoes",
+      "txt_0016": "Controle financeiro com vencimentos",
+      "txt_0017": "Ambiente seguro e humano",
+      "txt_0018": "Parceria escola-familia para cada fase da aprendizagem.",
+      "txt_0019": "Equipe pedagogica, secretaria e coordenacao em dialogo continuo para apoiar o progresso academico e socioemocional dos estudantes.",
+      "txt_0020": "Avaliacoes e acompanhamento individual",
+      "txt_0021": "Protocolos institucionais de seguranca",
+      "txt_0022": "Gestao escolar digital e responsiva",
+      "txt_0023": "Brincadeiras coletivas e convivencia",
+      "txt_0024": "Atividades com brinquedos didaticos",
+      "txt_0025": "Aprendizagem ativa em grupo",
+      "txt_0026": "A Essência da Nossa Educação",
+      "txt_0027": "Conheça os princípios que guiam o Centro Educacional Doce Infância e nossa proposta pedagógica fundamentada no Projeto Político Pedagógico.",
+      "txt_0028": "Nossa Missão",
+      "txt_0029": "Garantir educação de qualidade com acolhimento, escuta e intencionalidade pedagógica, promovendo autonomia, cidadania, repertório cultural e aprendizagem significativa.",
+      "txt_0030": "Nossa Visão",
+      "txt_0031": "Ser referência local em educação infantil e anos iniciais, com gestão participativa, práticas inclusivas e resultados de aprendizagem construídos com a família.",
+      "txt_0032": "Nossos Valores",
+      "txt_0033": "Respeito à infância e aos direitos de aprendizagem",
+      "txt_0034": "Equidade, inclusão e valorização da diversidade",
+      "txt_0035": "Cultura de paz, diálogo e ética nas relações",
+      "txt_0036": "Corresponsabilidade entre escola e família",
+      "txt_0040": "Matriculas abertas",
+      "txt_0041": "Solicite atendimento da secretaria para conhecer a proposta pedagogica, vagas por turma e orientacoes de adaptacao escolar.",
+      "txt_0042": "Resposta rápida da equipe de atendimento",
+      "txt_0043": "Orientação sobre documentação obrigatória",
+      "txt_0044": "Agendamento de visita presencial",
+      "txt_0045": "Áreas de ensino",
+      "txt_0046": "<p><span>Educação Infantil.</span></p>",
+      "txt_0047": "<p><span>Turmas de 2 a 5 anos com foco em interações, brincadeiras e desenvolvimento integral.</span></p>",
+      "txt_0048": "Conhecer etapa",
+      "txt_0049": "<p><span>Fundamental I</span></p>",
+      "txt_0050": "<p><span>Do 1º ao 5º ano com progressão por habilidades, leitura, escrita e resolução de problemas.</span></p>",
+      "txt_0051": "Conhecer etapa",
+      "txt_0052": "<p><span>Projetos Integradores.</span></p>",
+      "txt_0053": "<p><span>Vivências culturais, ciências, artes e atividades que conectam escola, família e território.</span></p>",
+      "txt_0054": "Ver projetos",
+      "txt_0055": "<p><span>Apoio Pedagógico.</span></p>",
+      "txt_0056": "<p><span>Plano de acompanhamento individual, recomposição e devolutivas regulares para os pais.</span></p>",
+      "txt_0057": "Acontece no Colégio",
+      "txt_0058": "Práticas de aprendizagem ativa em sala",
+      "txt_0059": "Atualizado em 23/02/2026",
+      "txt_0060": "As turmas participam de sequencias didaticas com exploracao, registro e partilha de resultados para fortalecer autonomia e protagonismo estudantil.",
+      "txt_0061": "Ler mais",
+      "txt_0062": "Mostra de experiências da Educação Infantil",
+      "txt_0063": "Atividades com familias e exposicao de registros das turmas de 2 a 5 anos.",
+      "txt_0064": "Semana da leitura no Fundamental I",
+      "txt_0065": "Projetos de oralidade, leitura compartilhada e producao textual do 1º ao 5º ano.",
+      "txt_0066": "Plantão pedagógico para responsáveis",
+      "txt_0067": "Atendimento agendado para orientacoes individualizadas de aprendizagem.",
+      "txt_0068": "Nossa Estrutura",
+      "txt_0069": "Ambientes organizados e preparados para brincar, investigar, conviver e aprender com segurança.",
+      "txt_0070": "Salas pedagógicas planejadas",
+      "txt_0071": "Ambientes organizados por etapa, com recursos adequados para cada faixa étaria.",
+      "txt_0072": "Espaços de ludicidade",
+      "txt_0073": "Ambientes para movimento, exploração, convívio e desenvolvimento socioemocional.",
+      "txt_0074": "Biblioteca e leitura",
+      "txt_0075": "Acervo de literatura infantil e apoio às rotinas de leitura do Fundamental I.",
+      "txt_0076": "Pátio e área de convivência",
+      "txt_0077": "Espaços monitorados para recreação, socialização e atividades coletivas.",
+      "txt_0078": "Quer saber mais?",
+      "txt_0079": "Apresentação institucional",
+      "txt_0080": "Vídeo institucional",
+      "txt_0081": "Acessar conteúdo",
+      "txt_0082": "Agenda escolar",
+      "txt_0083": "03/03 - Reunião de pais da Educação Infantil",
+      "txt_0084": "07/03 - Encontro pedagógico Fundamental I",
+      "txt_0085": "Fique por dentro das datas de reunioes, festividades e recadastramento.",
+      "txt_0086": "Ver calendário completo",
+      "txt_0087": "Contato e localizacao",
+      "txt_0088": "Atendimento",
+      "txt_0089": "Centro Educacional Doce Infancia",
+      "txt_0090": "Educacao Infantil e Fundamental I com foco no desenvolvimento integral.",
+      "txt_0091": "Links rapidos",
+      "txt_0092": "Instituição",
+      "txt_0093": "Ensino",
+      "txt_0094": "Convênios",
+      "txt_0095": "Portal",
+      "txt_0096": "Acessar área de pais",
+      "pageheroinstitutiontitle": "Instituicao",
+      "pageheroinstitutionsub": "Conheca a identidade do Centro Educacional Doce Infancia, com proposta pedagogica fundamentada no PPP para Educacao Infantil de 2 a 5 anos e Fundamental I do 1o ao 5o ano.",
+      "txt_0037": "Acessos rápidos para os pais",
+      "txt_0038": "Solicite atendimento da secretaria para conhecer a proposta pedagogica, vagas por turma e orientacoes de adaptacao escolar.",
+      "txt_0039": "Resposta rápida da equipe de atendimento",
+      "pageheroeducationtitle": "Ensino",
+      "pageheroeducationsub": "A rotina de ensino combina acolhimento, ludicidade e intencionalidade pedagogica para garantir evolucao continua de cada estudante.",
+      "txt_0097": "Instituicao",
+      "txt_0098": "Conheca a identidade do Centro Educacional Doce Infancia, com proposta pedagogica fundamentada no PPP para Educacao Infantil de 2 a 5 anos e Fundamental I do 1o ao 5o ano.",
+      "txt_0099": "Sobre a escola",
+      "txt_0100": "Apresentação Institucional",
+      "txt_0101": "O Centro Educacional Doce Infância, no exercício de sua autonomia pedagógica e administrativa e em consonância com as normas do Sistema Municipal de Ensino de Manaus, apresenta sua proposta educativa comprometida com a garantia do direito à educação, à aprendizagem e ao desenvolvimento integral dos estudantes.",
+      "txt_0102": "A proposta assegura a continuidade pedagógica entre a Educação Infantil e o Ensino Fundamental I, com práticas sistemáticas de leitura, escrita e matemática, sem prejuízo do desenvolvimento socioemocional, do repertório cultural e do protagonismo dos estudantes. O acolhimento, o cuidado e a aprendizagem norteiam nossas ações diárias.",
+      "txt_0103": "Identificacao da unidade",
+      "txt_0104": "Natureza: Instituicao privada de educacao basica",
+      "txt_0105": "Etapas: Infantil 2 a 5 anos e Fundamental I 1o ao 5o ano",
+      "txt_0106": "Endereco: Av. Camapua, 2366, Bairro Novo Aleixo, Manaus/AM",
+      "txt_0107": "Horario de atendimento: segunda a sexta, 07h as 17h",
+      "txt_0108": "Missao, visao e valores",
+      "txt_0109": "Missão",
+      "txt_0110": "Garantir educação de qualidade social, com acolhimento, cuidado e aprendizagem, promovendo desenvolvimento integral na Educação Infantil e progressão das aprendizagens no Ensino Fundamental I, com equidade, inclusão e participação das famílias.",
+      "txt_0111": "Visao",
+      "txt_0112": "Ser referencia local em educacao infantil e anos iniciais, com gestao participativa, praticas inclusivas e resultados de aprendizagem construidos com a familia.",
+      "txt_0113": "Valores e Princípios Fundamentais",
+      "txt_0114": "Proposta pedagogica do PPP",
+      "txt_0115": "Educação Infantil (2 a 5 anos)",
+      "txt_0116": "O cuidar e o educar são indissociáveis (alimentação, higiene e convivência).",
+      "txt_0117": "Direitos assegurados: Conviver, Brincar, Participar, Explorar, Expressar e Conhecer-se.",
+      "txt_0118": "Organização baseada em Campos de Experiência (O eu, o outro e o nós; Corpo, gestos e movimentos, etc).",
+      "txt_0119": "Mediação criativa com múltiplas linguagens e exploração estética.",
+      "txt_0120": "Avaliação por documentação pedagógica e relatórios bimestrais sem caráter classificatório.",
+      "txt_0121": "Ensino Fundamental I (1º ao 5º ano)",
+      "txt_0122": "Progressão por áreas (Linguagens, Matemática, Ciências da Natureza e Sociais).",
+      "txt_0123": "Consolidação da alfabetização, fluência leitora e letramento.",
+      "txt_0124": "Matemática orientada para raciocínio lógico e resolução de problemas práticos e jogos.",
+      "txt_0125": "Metodologia baseada em ensino explícito (quando necessário), letramento e projetos integradores curriculares.",
+      "txt_0126": "Recomposição contínua via ensino guiado e pequenos grupos para alunos com defasagens.",
+      "txt_0127": "Como a escola organiza o trabalho",
+      "txt_0128": "1. Planejamento pedagogico",
+      "txt_0129": "Planejamento anual, bimestral e semanal orientado por objetivos de aprendizagem.",
+      "txt_0130": "2. Acompanhamento continuo",
+      "txt_0131": "Monitoramento da frequencia, desenvolvimento e evidencias de aprendizagem por estudante.",
+      "txt_0132": "3. Devolutivas para familias",
+      "txt_0133": "Reunioes, plantoes pedagogicos e comunicados com orientacoes claras de acompanhamento.",
+      "txt_0134": "4. Melhoria permanente",
+      "txt_0135": "Revisao de praticas, formacao docente e ajustes metodologicos ao longo do ano letivo.",
+      "txt_0136": "Diferenciais institucionais",
+      "txt_0137": "Ambiente acolhedor",
+      "txt_0138": "Espacos preparados para brincar, investigar, conviver e aprender com seguranca.",
+      "txt_0139": "Inclusao e acessibilidade",
+      "txt_0140": "Adaptacoes pedagogicas e suporte individualizado quando necessario para cada estudante.",
+      "txt_0141": "Gestao participativa",
+      "txt_0142": "Dialogo permanente com pais e responsaveis na construcao das trajetorias escolares.",
+      "txt_0143": "Infraestrutura e Avaliação",
+      "txt_0144": "Cantinhos de leitura e resolução de problemas, avaliações baseadas em evidências concretas, construção de mapas de habilidades, instrumentos de recomposição e intervenções precoces.",
+      "txt_0145": "Parceria com as famílias",
+      "txt_0146": "A escola compreende a família como parte essencial do processo educativo e mantém canais de escuta, orientação e acompanhamento para cada etapa da formação.",
+      "txt_0147": "Ver Protocolos de Segurança",
+      "txt_0148": "Ensino",
+      "pageherologintitle": "Login",
+      "pageherologinsub": "Area segura para pais e administradores com acesso completo a dados escolares, comunicacao, documentos e financeiro.",
+      "txt_0149": "A rotina de ensino combina acolhimento, ludicidade e intencionalidade pedagogica para garantir evolucao continua de cada estudante.",
+      "txt_0150": "A organizacao pedagogica considera continuidade entre etapas, progressao das aprendizagens e acompanhamento sistematico com devolutivas para as familias.",
+      "txt_0151": "Educacao Infantil",
+      "txt_0152": "Fundamental I",
+      "txt_0153": "Turmas da Educação Infantil (2 a 5 anos)",
+      "txt_0154": "Maternal I e Maternal II",
+      "txt_0155": "Jardim I e Jardim II",
+      "txt_0156": "Turnos de 4 horas: 07h-11h e 13h-17h",
+      "pageherotransicaotitle": "Transição por Etapas",
+      "pageherotransicaosub": "Continuidade pedagógica da Educação Infantil ao 5º ano do Fundamental I.",
+      "txt_0157": "Concepção de criança como sujeito histórico, de direitos e protagonista de experiências.",
+      "txt_0158": "Foco Pedagógico e Campos de Experiência",
+      "txt_0159": "Interações e brincadeiras como eixo central do aprendizado.",
+      "txt_0160": "Múltiplas linguagens: expressão corporal, literatura, artes visuais, música e exploração do mundo.",
+      "txt_0161": "Promoção da autonomia, autorregulação e socialização.",
+      "pageheroavaliacaotitle": "Avaliação e Devolutivas",
+      "pageheroavaliacaosub": "Processo contínuo com registros, orientações e acompanhamento individualizado.",
+      "txt_0162": "Ambientes intencionalmente organizados (cantinhos/estações).",
+      "txt_0163": "Avaliação na Educação Infantil",
+      "txt_0164": "A avaliação é formativa e processual, sem caráter classificatório, focada na observação sistemática do desenvolvimento. A nossa equipe utiliza a documentação pedagógica e elabora portfólios, registros e produções contínuas, garantindo segurança na transição, devolutivas periódicas qualificadas às famílias e a adaptação acolhedora.",
+      "txt_0165": "Conhecer Metodologia de Avaliação",
+      "txt_0166": "Ensino Fundamental I (1º ao 5º ano)",
+      "txt_0167": "O estudante como sujeito ativo em situações didáticas desafiadoras.",
+      "txt_0168": "Rotinas sistemáticas de leitura diária, letramento e produção textual.",
+      "pageheroinclusaotitle": "Inclusão e Apoios",
+      "pageheroinclusaosub": "Estratégias para participação de todos, com adaptações pedagógicas quando necessário.",
+      "txt_0169": "Matemática focada no raciocínio lógico, resolução de problemas e jogos.",
+      "txt_0170": "Cultura de paz, ética e prevenção de bullying no cotidiano escolar.",
+      "txt_0171": "Educação Cidadã e Componentes",
+      "txt_0172": "Linguagens, Matemática, Ciências da Natureza e Ciências Humanas.",
+      "txt_0173": "Projetos integradores valorizando o contexto amazônico local e as potencialidades do território.",
+      "txt_0174": "Estímulo constante do repertório cultural e à cidadania nas aulas diárias.",
+      "txt_0175": "Avaliação e Recomposição de Aprendizagens",
+      "pageherocomunicacaotitle": "Comunicação Escola-Família",
+      "pageherocomunicacaosub": "Agenda, reuniões, plantões e atendimento agendado com registro de encaminhamentos.",
+      "txt_0176": "A avaliação é diagnóstica, formativa e contínua. Baseia-se em evidências com o uso de rubricas, mapas de habilidades e listas de verificação. A escola mantém rotina de recomposição paralela com pequenas intervenções e grupos de reensino planejados para estudantes necessitados.",
+      "txt_0177": "Conhecer Metodologia de Avaliação",
+      "txt_0178": "A transição entre etapas é feita de forma fluída e acolhedora",
+      "pageheroportaltitle": "Portal da Família",
+      "pageheroportalsub": "Acesso a notas descritivas, recados, documentos e situação financeira dos filhos.",
+      "txt_0179": "Ler sobre Transição: Infantil → Fundamental",
+      "txt_0180": "Atividades Extracurriculares",
+      "txt_0181": "Ballet",
+      "txt_0182": "Desenvolvimento da coordenacao motora, flexibilidade e expressao corporal de forma ludica e disciplinada.",
+      "pageherosegurancatitle": "Segurança e Bem-Estar",
+      "pageherosegurancasub": "Protocolos de entrada/saída, primeiros cuidados e comunicação imediata em intercorrências.",
+      "txt_0183": "Judo",
+      "txt_0184": "Foco no desenvolvimento do equilibrio fisico e mental, respeito mutuo e autoconfianca nas defesas.",
+      "txt_0185": "Recreação Aquática",
+      "txt_0186": "Iniciação e adaptação ao ambiente aquático focada na segurança, saúde e socialização.",
+      "txt_0187": "Apoios para estudantes e familias",
+      "txt_0188": "Inclusão e Acessibilidade",
+      "txt_0189": "Adaptações razoáveis de tempo, materiais, linguagem e avaliação para garantir participação e aprendizagem de todos."
+    },
+    "customBlocks": {
+      "home": [],
+      "institution": [],
+      "education": [],
+      "convênios": [],
+      "mural": [],
+      "contact": [],
+      "login": [],
+      "transição": [],
+      "avaliação": [],
+      "inclusao": [],
+      "comunicação": [],
+      "portal": [],
+      "segurança": []
+    },
+    "media": {
+      "heroSlide1": "assets/images/kids-collective-1.jpg",
+      "heroSlide2": "assets/images/kids-didactic-toys.jpg",
+      "heroSlide3": "assets/images/kids-classroom-group.jpg",
+      "pageHeroInstitution": "assets/images/kids-ludic-activity.jpg",
+      "pageHeroEducation": "assets/images/kids-team-work.jpg",
+      "pageHeroContact": "assets/images/kids-workshop-group.jpg",
+      "pageHeroLogin": "assets/images/kids-circle-play.jpg",
+      "pageHeroTransicao": "assets/images/kids-collective-1.jpg",
+      "pageHeroAvaliacao": "assets/images/kids-ludic-activity.jpg",
+      "pageHeroInclusao": "assets/images/kids-cognitive-activity.jpg",
+      "pageHeroComunicacao": "assets/images/kids-workshop-group.jpg",
+      "pageHeroPortal": "assets/images/kids-team-work.jpg",
+      "pageHeroSeguranca": "assets/images/kids-circle-play.jpg",
+      "teachingInfantil": "assets/images/site-media-teachingInfantil-1772676435318-9598.jpg",
+      "teachingFundamental": "assets/images/site-media-teachingFundamental-1772659984727-4079.jpg",
+      "teachingProjects": "assets/images/site-media-teachingProjects-1772676484822-7611.jpg",
+      "teachingSupport": "assets/images/site-media-teachingSupport-1772676503239-1528.jpg",
+      "videoPlaceholder": "assets/images/kids-classroom-group.jpg",
+      "mapPlaceholder": "assets/images/kids-ludic-activity.jpg",
+      "homeRibbon1": "assets/images/site-media-homeRibbon1-1772481944531-1459.jpg",
+      "homeRibbon2": "assets/images/site-media-homeRibbon2-1772481978232-2378.jpg",
+      "homeRibbon3": "assets/images/site-media-homeRibbon3-1772482028338-9637.jpg",
+      "institution1": "assets/images/kids-ludic-activity.jpg",
+      "institution2": "assets/images/kids-circle-play.jpg",
+      "institution3": "assets/images/kids-cognitive-activity.jpg",
+      "education1": "assets/images/site-media-education1-1772647355609-8387.jpg",
+      "education2": "assets/images/site-media-education2-1772647369638-2732.jpg",
+      "education3": "assets/images/site-media-education3-1772647417772-8213.jpg",
+      "contact1": "assets/images/kids-collective-1.jpg",
+      "contact2": "assets/images/kids-didactic-toys.jpg",
+      "login1": "assets/images/site-media-login1-1772646777774-9613.jpg",
+      "newsFeatureMain": "assets/images/site-media-newsFeatureMain-1772482199923-9902.jpg",
+      "newsItem1": "assets/images/site-media-newsItem1-1772482331732-4496.jpg",
+      "newsItem2": "assets/images/site-media-newsItem2-1772647041038-5192.jpg",
+      "newsItem3": "assets/images/site-media-newsItem3-1772647090963-1603.jpg",
+      "structure1": "assets/images/site-media-structure1-1772646957319-7923.jpg",
+      "structure2": "assets/images/site-media-structure2-1772481787161-8901.jpg",
+      "structure3": "assets/images/site-media-structure3-1772481855404-7319.jpg",
+      "structure4": "assets/images/site-media-structure4-1772481898831-4639.jpg"
+    }
+  },
+  "messages": [
+    {
+      "id": "m17722579036844",
+      "senderId": "u4",
+      "senderRole": "admin",
+      "senderName": "Coordenacao",
+      "parentId": "u177224086366131",
+      "content": "oi",
+      "createdAt": "2026-02-28T05:51:43.684Z",
+      "read": false
+    },
+    {
+      "id": "m1772257913801153",
+      "senderId": "u4",
+      "senderRole": "admin",
+      "senderName": "Coordenacao",
+      "parentId": "u1772227981890660",
+      "content": "inicio",
+      "createdAt": "2026-02-28T05:51:53.801Z",
+      "read": false
+    }
+  ],
+  "mural": [
+    {
+      "id": "m1772302563862135",
+      "title": "Dia das Crianças",
+      "date": "2025-10-12",
+      "description": "Brincadeiras e muita diversão, com comida e lanches para as crianças, pais e responsáveis. Momento de alegria e descontração.",
+      "images": [],
+      "createdAt": "2026-03-11"
+    },
+    {
+      "id": "m1772302673932795",
+      "title": "Dia das Mães",
+      "date": "2025-05-11",
+      "description": "Data especial para as mães. Momento de agradecer a Deus pela benção da maternidade.",
+      "images": [
+        "assets/images/site-media-teachingInfantil-1772676435318-9598.jpg"
+      ],
+      "createdAt": "2026-03-11"
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "createdAt": "2026-02-23T18:22:42.937Z",
+  "updatedAt": "2026-03-12T02:22:54.681Z",
+  "users": [
+    {
+      "id": "u1",
+      "role": "parent",
+      "name": "Ana Beatriz",
+      "email": "ana@família.com",
+      "studentIds": [
+        "s2",
+        "s5"
+      ],
+      "passwordHash": "1da7c964e0cb2a95a90abfc85d88e4943c35814b60c34ddd8f92c383d8a87c7a75822ff4ab2c1f4c2283909d4922ea1bab0adb0d081f3e8f979a6e0281f9741c",
+      "passwordSalt": "3811072f55981a4df06bfe7ceddd7186"
+    },
+    {
+      "id": "u2",
+      "role": "parent",
+      "name": "Marcos Lima",
+      "email": "marcos@família.com",
+      "studentIds": [
+        "s4"
+      ],
+      "passwordHash": "5a0f6f062d51054358e8e2e7f2f39d9952b2ac57c58ae9123ce72ecaa71bc0cf9751fbfa5b444dc02a793ae7feb278f77026dd56c0e7bdccdf988e323dffee88",
+      "passwordSalt": "54327e6a2c96b65fef7b6291948058bf"
+    },
+    {
+      "id": "u3",
+      "role": "parent",
+      "name": "Carla Souza",
+      "email": "carla@família.com",
+      "studentIds": [
+        "s8",
+        "s9"
+      ],
+      "passwordHash": "e09501b2f05ef511dbdabcbbee437cb21a79b6fc0e1c4630c47900f32f4f6e133aa3931be7fb127e19bb72c04d51d23a2807e2451b2d4800d63fb0b4ad20ba2f",
+      "passwordSalt": "dfb50c31490df1f839df617a1349104c"
+    },
+    {
+      "id": "u4",
+      "role": "admin",
+      "name": "Coordenacao",
+      "email": "admin@doceinfancia.com",
+      "studentIds": [],
+      "passwordHash": "b80d5ca0af7df3a8d7669a4e3318c7f325ea34805c95d3a23787789fcb49692abd04a1393ec688634be85f8b19ba05785edd311355cded7d12776670eb57e404",
+      "passwordSalt": "ee22c058b962a641f2537c2964ccf622"
+    },
+    {
+      "id": "u1772218728418213",
+      "role": "parent",
+      "name": "Joao Silva",
+      "email": "joao@exemplo.com",
+      "studentIds": [],
+      "passwordHash": "fa6495f66d1b31a60323a6d58d12dc83f0297015afe377a8dba3ed7badcb6c67c8c39a1068b11a12dda6a05512db687bc43581b7ca5e2932a1b7f4d90c1ddba1",
+      "passwordSalt": "209365365d72f66fe2584e2b85f9e0cf"
+    },
+    {
+      "id": "u1772227981890660",
+      "role": "parent",
+      "name": "Jarsson",
+      "email": "jarsson_retornadfo@hotmail.com",
+      "studentIds": [],
+      "passwordHash": "d1a78263b860345c88d8c0aac6bff4558f8f2c4ee783eac07764c4b80797b6bdc818f5f03743d9b147f4265daa5bf25ada2dedfe041dc21f3af22424d6aa7ae4",
+      "passwordSalt": "ef05a23cf82b372d8d9390e2797fd285"
+    },
+    {
+      "id": "u1772230206488968",
+      "role": "parent",
+      "name": "Maria Souza",
+      "email": "maria.test@exemplo.com",
+      "studentIds": [],
+      "passwordHash": "f32bac3876971f405779707c118bc8d23ab758777ae1b699ca51420cf4d3fd5d2f49bc97a4bef8c454ff4d8e33b0a1b6b6ebe5d03164ff023eb5ae2d4a0e3a9a",
+      "passwordSalt": "6db334d36d541b4c84c2135cc2307098"
+    },
+    {
+      "id": "u177224086366131",
+      "role": "parent",
+      "name": "Jarsson",
+      "email": "jarsson_retornado@hotmail.com",
+      "studentIds": [
+        "s2"
+      ],
+      "passwordHash": "7d66e99371d480c4ed0e2d080f81f1f950c233f7d66793a0823782910c8147e6a20b6f9ebf0c040c501e5f1460722e5e6ea170dca197dd5ceb3d5322fecdbc74",
+      "passwordSalt": "c614743e31a221dc6a906493bc1b08d1"
+    },
+    {
+      "id": "u1772589278423336",
+      "role": "parent",
+      "name": "Gisele",
+      "email": "giseleleite.gl21@gmail.com",
+      "studentIds": [
+        "s1"
+      ],
+      "passwordHash": "a9185d9249597df7997f4650ca6d156c8a9383b1e71f142d67f98913deec4dfd8aafa432d9205dd93a14c79b4f0c63ad796f02cef9895a04adb0d5dd64dba44a",
+      "passwordSalt": "bb373a41b331cf37db29e4c6c6955d87"
+    }
+  ],
+  "students": [
+    {
+      "id": "s1",
+      "name": "Helena Rocha",
+      "age": 2,
+      "segment": "infantil",
+      "series": "Infantil 2 anos",
+      "className": "G2 Manha",
+      "teacher": "Prof. Luana",
+      "attendance": 96,
+      "evaluations": [
+        "Adaptacao social excelente",
+        "Coordenacao motora em evolucao"
+      ],
+      "notes": "Participa bem das atividades sensoriais."
+    },
+    {
+      "id": "s2",
+      "name": "Miguel Beatriz",
+      "age": 3,
+      "segment": "infantil",
+      "series": "Infantil 3 anos",
+      "className": "G3 Manha",
+      "teacher": "Prof. Silvia",
+      "attendance": 94,
+      "evaluations": [
+        "Boa interacao em roda",
+        "Reconhece cores principais"
+      ],
+      "notes": "Avanco consistente de linguagem."
+    },
+    {
+      "id": "s3",
+      "name": "Livia Santos",
+      "age": 4,
+      "segment": "infantil",
+      "series": "Infantil 4 anos",
+      "className": "G4 Tarde",
+      "teacher": "Prof. Leticia",
+      "attendance": 98,
+      "evaluations": [
+        "Excelente autonomia",
+        "Iniciacao em pre-escrita"
+      ],
+      "notes": "Demonstra curiosidade e lideranca positiva."
+    },
+    {
+      "id": "s4",
+      "name": "Arthur Lima",
+      "age": 5,
+      "segment": "infantil",
+      "series": "Infantil 5 anos",
+      "className": "G5 Manha",
+      "teacher": "Prof. Renata",
+      "attendance": 92,
+      "evaluations": [
+        "Leitura de silabas iniciais",
+        "Otima colaboracao em grupo"
+      ],
+      "notes": "Pronto para transicao ao Fundamental I."
+    },
+    {
+      "id": "s5",
+      "name": "Clara Beatriz",
+      "age": 6,
+      "segment": "fundamental",
+      "series": "1o ano",
+      "className": "Fund I-A",
+      "teacher": "Prof. Mariana",
+      "attendance": 95,
+      "evaluations": [
+        "Leitura inicial consolidada",
+        "Boa evolucao em matematica"
+      ],
+      "notes": "Precisa reforcar rotina de tarefas de casa."
+    },
+    {
+      "id": "s6",
+      "name": "Joao Pedro",
+      "age": 7,
+      "segment": "fundamental",
+      "series": "2o ano",
+      "className": "Fund I-B",
+      "teacher": "Prof. Bianca",
+      "attendance": 97,
+      "evaluations": [
+        "Interpretacao de texto acima da media",
+        "Calculo mental consistente"
+      ],
+      "notes": "Participa ativamente dos projetos."
+    },
+    {
+      "id": "s7",
+      "name": "Sofia Mendes",
+      "age": 8,
+      "segment": "fundamental",
+      "series": "3o ano",
+      "className": "Fund I-C",
+      "teacher": "Prof. Paula",
+      "attendance": 91,
+      "evaluations": [
+        "Bom desempenho em ciencias",
+        "Necessita foco em ortografia"
+      ],
+      "notes": "Recomendado reforco de escrita 2x/semana."
+    },
+    {
+      "id": "s8",
+      "name": "Gabriel Souza",
+      "age": 9,
+      "segment": "fundamental",
+      "series": "4o ano",
+      "className": "Fund I-D",
+      "teacher": "Prof. Talita",
+      "attendance": 90,
+      "evaluations": [
+        "Excelente resolucao de problemas",
+        "Leitura fluente"
+      ],
+      "notes": "Acompanhamento de rotina para evitar faltas."
+    },
+    {
+      "id": "s9",
+      "name": "Isabela Souza",
+      "age": 10,
+      "segment": "fundamental",
+      "series": "5o ano",
+      "className": "Fund I-E",
+      "teacher": "Prof. Fernanda",
+      "attendance": 96,
+      "evaluations": [
+        "Desempenho forte em producao textual",
+        "Otimo raciocinio logico"
+      ],
+      "notes": "Preparacao para Fundamental II em andamento."
+    },
+    {
+      "id": "s1771875071935789",
+      "name": "Jarsson Fernandes",
+      "age": 11,
+      "segment": "fundamental",
+      "series": "5° serie",
+      "className": "1",
+      "teacher": "Gisele Leite",
+      "attendance": 100,
+      "evaluations": [
+        "Cadastro inicial"
+      ],
+      "notes": "Aluno cadastrado recentemente."
+    }
+  ],
+  "documents": [
+    {
+      "id": "d1",
+      "studentId": "s2",
+      "title": "Certidao de nascimento",
+      "status": "Aprovado",
+      "updatedAt": "2026-02-10"
+    },
+    {
+      "id": "d2",
+      "studentId": "s2",
+      "title": "Comprovante de vacinacao",
+      "status": "Em analise",
+      "updatedAt": "2026-02-14"
+    },
+    {
+      "id": "d3",
+      "studentId": "s4",
+      "title": "Contrato escolar",
+      "status": "Aprovado",
+      "updatedAt": "2026-02-08"
+    },
+    {
+      "id": "d4",
+      "studentId": "s5",
+      "title": "Boletim 1o bimestre",
+      "status": "Disponivel",
+      "updatedAt": "2026-02-15"
+    },
+    {
+      "id": "d5",
+      "studentId": "s8",
+      "title": "Boletim 1o bimestre",
+      "status": "Disponivel",
+      "updatedAt": "2026-02-16"
+    },
+    {
+      "id": "d6",
+      "studentId": "s9",
+      "title": "Autorizacao de passeio",
+      "status": "Pendente",
+      "updatedAt": "2026-02-18"
+    },
+    {
+      "id": "d1771885024995582",
+      "studentId": "s1771875071935789",
+      "title": "boleto",
+      "status": "Aprovado",
+      "updatedAt": "2026-02-23"
+    },
+    {
+      "id": "d1772256749807735",
+      "studentId": "s1771875071935789",
+      "title": "Ferias",
+      "status": "Pendente",
+      "updatedAt": "2026-02-28"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "f1",
+      "studentId": "s2",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 820,
+      "status": "Pago"
+    },
+    {
+      "id": "f2",
+      "studentId": "s5",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 920,
+      "status": "Pendente"
+    },
+    {
+      "id": "f3",
+      "studentId": "s4",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 860,
+      "status": "Pago"
+    },
+    {
+      "id": "f4",
+      "studentId": "s8",
+      "description": "Mensalidade Fevereiro/2026",
+      "dueDate": "2026-02-10",
+      "amount": 980,
+      "status": "Pago"
+    },
+    {
+      "id": "f5",
+      "studentId": "s9",
+      "description": "Material didatico 2026",
+      "dueDate": "2026-03-05",
+      "amount": 450,
+      "status": "Pendente"
+    },
+    {
+      "id": "f1772256115921451",
+      "studentId": "s1771875071935789",
+      "description": "Fardamento",
+      "dueDate": "2026-02-28",
+      "amount": 200,
+      "status": "Pendente"
+    },
+    {
+      "id": "f1772256404178916",
+      "studentId": "s2",
+      "description": "Fev/Mensalidade",
+      "dueDate": "2026-02-28",
+      "amount": 500,
+      "status": "Pago"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Reuniao de pais",
+      "message": "Reuniao geral na sexta-feira as 18h no auditorio.",
+      "target": "all",
+      "createdAt": "2026-02-20"
+    },
+    {
+      "id": "a2",
+      "title": "Projeto Sensorial",
+      "message": "Turmas do Infantil participarao da semana sensorial.",
+      "target": "infantil",
+      "createdAt": "2026-02-17"
+    },
+    {
+      "id": "a3",
+      "title": "Feira de Ciencias",
+      "message": "Fundamental I apresentara projetos no dia 28/02.",
+      "target": "fundamental",
+      "createdAt": "2026-02-19"
+    }
+  ],
+  "siteContent": {
+    "homeCards": [
+      {
+        "id": "hc1",
+        "title": "Test",
+        "description": "Test",
+        "linkPage": "login"
+      },
+      {
+        "id": "hc2",
+        "title": "Test",
+        "description": "Test",
+        "linkPage": "login"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "fq1",
+        "question": "Q",
+        "answer": "A"
+      }
+    ],
+    "texts": {
+      "txt_0029": "Garantir educação de qualidade social, com acolhimento, cuidado e aprendizagem, promovendo desenvolvimento integral na Educação Infantil e progressão das aprendizagens no Ensino Fundamental I, com equidade, inclusão e participação das famílias.",
+      "txt_0031": "Ser referência local em educação infantil e anos iniciais, com gestão participativa, práticas inclusivas e resultados de aprendizagem construídos com a família.",
+      "txt_0033": "Respeito à infância e aos direitos de aprendizagem",
+      "txt_0034": "Equidade, inclusão e valorização da diversidade",
+      "txt_0035": "Cultura de paz, diálogo e ética nas relações",
+      "txt_0036": "Corresponsabilidade entre escola e família",
+      "txt_0041": "A escola no Bairro Novo Aleixo opera em turnos de 4 horas (Manhã e Tarde), focada no desenvolvimento integral e na alfabetização.",
+      "txt_0157": "Na Educação Infantil, a criança é reconhecida como sujeito histórico, de direitos e protagonista de experiências. Aprende e se desenvolve por meio de interações e brincadeiras nas 4 horas diárias.",
+      "txt_0158": "Educação Infantil (Maternal I ao Jardim II)",
+      "txt_0159": "O cuidar e o educar são indissociáveis. A rotina integra alimentação, higiene, descanso e aprendizagem guiada pela ludicidade.",
+      "txt_0160": "Direitos de aprendizagem da BNCC assegurados: Conviver, Brincar, Participar, Explorar, Expressar e Conhecer-se.",
+      "txt_0161": "Múltiplas linguagens, ambientes elaborados e interações diárias moldam os 5 campos de experiências estruturando o processo formativo.",
+      "txt_0164": "A avaliação na Educação Infantil é formativa e processual, sem caráter classificatório, sendo baseada na observação sistemática do desenvolvimento diário. Construímos uma robusta documentação pedagógica e elaboramos portfólios, produzindo relatórios bimestrais focados nos avanços da criança.",
+      "txt_0167": "Ensino Fundamental I: Do 1º ao 5º ano o estudante é um sujeito ativo durante o processo de aprendizagem, com foco em fluência leitora e letramento.",
+      "txt_0168": "Matemática orientada ao raciocínio lógico investigativo e à resolução de problemas aplicados nas rotinas interdisciplinares.",
+      "txt_0169": "A escola assegura a progressão contínua das habilidades com acompanhamento constante, diagnósticos de recomposição e ensino explícito.",
+      "txt_0176": "A avaliação no Ensino Fundamental I é estritamente diagnóstica, formativa e paralela. Fundamentada em evidências, a equipe docente utiliza rubricas transparentes, mapeamento de habilidades e intervenções planejadas assegurando reensino estruturado em pequenos grupos.",
+      "txt_0188": "Educação Inclusiva Transversal",
+      "txt_0189": "Asseguramos matrícula e ambiente acolhedor a todos sem exigência prêvia de laudo. A inclusão ocorre com as devidas adaptações pedagógicas de tempo/metodologia e adoção de Planos Educacionais Individualizados (PEI/PAI) contínuos para estudantes com TEA, Síndrome de Down e demais.",
+      "pageherosegurancasub": "Garantimos proteção integral, mediação de conflitos, manejo de emergências e controle rígido no protocolo de acesso das crianças.",
+      "pageherocomunicacaosub": "Comunicação fundamentada na corresponsabilidade e clareza, realizada via portal e reuniões regulares estabelecendo parceria entre família e escola."
+    },
+    "customBlocks": {
+      "home": [],
+      "institution": [],
+      "education": [],
+      "convênios": [],
+      "mural": [],
+      "contact": [],
+      "login": [],
+      "transição": [],
+      "avaliação": [],
+      "inclusao": [],
+      "comunicação": [],
+      "portal": [],
+      "segurança": []
+    },
+    "media": {
+      "heroSlide1": "assets/images/kids-collective-1.jpg",
+      "heroSlide2": "assets/images/kids-didactic-toys.jpg",
+      "heroSlide3": "assets/images/kids-classroom-group.jpg",
+      "pageHeroInstitution": "assets/images/kids-ludic-activity.jpg",
+      "pageHeroEducation": "assets/images/kids-team-work.jpg",
+      "pageHeroContact": "assets/images/kids-workshop-group.jpg",
+      "pageHeroLogin": "assets/images/kids-circle-play.jpg",
+      "pageHeroTransicao": "assets/images/kids-collective-1.jpg",
+      "pageHeroAvaliacao": "assets/images/kids-ludic-activity.jpg",
+      "pageHeroInclusao": "assets/images/kids-cognitive-activity.jpg",
+      "pageHeroComunicacao": "assets/images/kids-workshop-group.jpg",
+      "pageHeroPortal": "assets/images/kids-team-work.jpg",
+      "pageHeroSeguranca": "assets/images/kids-circle-play.jpg",
+      "teachingInfantil": "assets/images/site-media-teachingInfantil-1772676435318-9598.jpg",
+      "teachingFundamental": "assets/images/site-media-teachingFundamental-1772659984727-4079.jpg",
+      "teachingProjects": "assets/images/site-media-teachingProjects-1772676484822-7611.jpg",
+      "teachingSupport": "assets/images/site-media-teachingSupport-1772676503239-1528.jpg",
+      "videoPlaceholder": "assets/images/kids-classroom-group.jpg",
+      "mapPlaceholder": "assets/images/kids-ludic-activity.jpg",
+      "homeRibbon1": "assets/images/site-media-homeRibbon1-1772481944531-1459.jpg",
+      "homeRibbon2": "assets/images/site-media-homeRibbon2-1772481978232-2378.jpg",
+      "homeRibbon3": "assets/images/site-media-homeRibbon3-1772482028338-9637.jpg",
+      "institution1": "assets/images/kids-ludic-activity.jpg",
+      "institution2": "assets/images/kids-circle-play.jpg",
+      "institution3": "assets/images/kids-cognitive-activity.jpg",
+      "education1": "assets/images/site-media-education1-1772647355609-8387.jpg",
+      "education2": "assets/images/site-media-education2-1772647369638-2732.jpg",
+      "education3": "assets/images/site-media-education3-1772647417772-8213.jpg",
+      "contact1": "assets/images/kids-collective-1.jpg",
+      "contact2": "assets/images/kids-didactic-toys.jpg",
+      "login1": "assets/images/site-media-login1-1772646777774-9613.jpg",
+      "newsFeatureMain": "assets/images/site-media-newsFeatureMain-1772482199923-9902.jpg",
+      "newsItem1": "assets/images/site-media-newsItem1-1772482331732-4496.jpg",
+      "newsItem2": "assets/images/site-media-newsItem2-1772647041038-5192.jpg",
+      "newsItem3": "assets/images/site-media-newsItem3-1772647090963-1603.jpg",
+      "structure1": "assets/images/site-media-structure1-1772646957319-7923.jpg",
+      "structure2": "assets/images/site-media-structure2-1772481787161-8901.jpg",
+      "structure3": "assets/images/site-media-structure3-1772481855404-7319.jpg",
+      "structure4": "assets/images/site-media-structure4-1772481898831-4639.jpg"
+    }
+  },
+  "messages": [
+    {
+      "id": "m17722579036844",
+      "senderId": "u4",
+      "senderRole": "admin",
+      "senderName": "Coordenacao",
+      "parentId": "u177224086366131",
+      "content": "oi",
+      "createdAt": "2026-02-28T05:51:43.684Z",
+      "read": false
+    },
+    {
+      "id": "m1772257913801153",
+      "senderId": "u4",
+      "senderRole": "admin",
+      "senderName": "Coordenacao",
+      "parentId": "u1772227981890660",
+      "content": "inicio",
+      "createdAt": "2026-02-28T05:51:53.801Z",
+      "read": false
+    }
+  ],
+  "mural": [
+    {
+      "id": "m1772302563862135",
+      "title": "Dia das Crianças",
+      "date": "2025-10-12",
+      "description": "Brincadeiras e muita diversão, com comida e lanches para as crianças, pais e responsáveis. Momento de alegria e descontração.",
+      "images": [],
+      "createdAt": "2026-03-11"
+    },
+    {
+      "id": "m1772302673932795",
+      "title": "Dia das Mães",
+      "date": "2025-05-11",
+      "description": "Data especial para as mães. Momento de agradecer a Deus pela benção da maternidade.",
+      "images": [
+        "assets/images/site-media-teachingInfantil-1772676435318-9598.jpg"
+      ],
+      "createdAt": "2026-03-11"
+    }
+  ]
+}
