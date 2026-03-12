@@ -111,3 +111,4 @@ Este projeto e funcional para uso local e validacao de processo. Para producao r
 - HTTPS, rotacao de tokens, rate limit e hardening de seguranca.
 - politicas LGPD (consentimento, retention e minimizacao de dados).
 # SiteGestaoEscolar
+# SiteGestaoEscolar
