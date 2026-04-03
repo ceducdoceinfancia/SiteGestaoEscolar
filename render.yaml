@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: doce-infancia-gestao
+    env: docker
+    dockerfilePath: ./Dockerfile
+    disk:
+      name: doce-dados
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: true
+      - key: SEED_ADMIN_PASSWORD
+        sync: false
+      - key: SEED_PARENT_PASSWORD
+        sync: false
