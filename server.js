@@ -540,7 +540,7 @@ async function requestHandler(req, res) {
     if (pathname === "/api/login" && req.method === "POST") {
       const body = await parseJsonBody(req);
       const ip = getClientIp(req);
-      return handleLogin(res, body, ip, sessions);
+      return await handleLogin(res, body, ip, sessions);
     }
 
     if (pathname === "/api/logout" && req.method === "POST") {
@@ -561,34 +561,34 @@ async function requestHandler(req, res) {
       const auth = requireAuth(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleMarkInvoicePaid(res, auth.user, body);
+      return await handleMarkInvoicePaid(res, auth.user, body);
     }
 
     if (pathname === "/api/messages" && req.method === "GET") {
       const auth = requireAuth(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleGetMessages(res, auth.user);
+      return await handleGetMessages(res, auth.user);
     }
 
     if (pathname === "/api/messages" && req.method === "POST") {
       const auth = requireAuth(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleSendMessage(res, auth.user, body);
+      return await handleSendMessage(res, auth.user, body);
     }
 
     if (pathname === "/api/admin/parents" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateParent(res, body);
+      return await handleCreateParent(res, body);
     }
 
     if (pathname === "/api/admin/students" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateStudent(res, body);
+      return await handleCreateStudent(res, body);
     }
 
     const patchStudentMatch = pathname.match(/^\/api\/admin\/students\/([^/]+)$/);
@@ -596,28 +596,28 @@ async function requestHandler(req, res) {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUpdateStudent(res, patchStudentMatch[1], body);
+      return await handleUpdateStudent(res, patchStudentMatch[1], body);
     }
 
     if (pathname === "/api/admin/invoices" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateInvoice(res, body);
+      return await handleCreateInvoice(res, body);
     }
 
     if (pathname === "/api/admin/documents" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateDocument(res, body);
+      return await handleCreateDocument(res, body);
     }
 
     if (pathname === "/api/admin/announcements" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateAnnouncement(res, body);
+      return await handleCreateAnnouncement(res, body);
     }
 
     const patchAnnouncementMatch = pathname.match(/^\/api\/admin\/announcements\/([^/]+)$/);
@@ -625,56 +625,56 @@ async function requestHandler(req, res) {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUpdateAnnouncement(res, patchAnnouncementMatch[1], body);
+      return await handleUpdateAnnouncement(res, patchAnnouncementMatch[1], body);
     }
 
     if (pathname === "/api/admin/site-content/home-cards" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateHomeCard(res, body);
+      return await handleCreateHomeCard(res, body);
     }
 
     if (pathname === "/api/admin/site-content/faqs" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateFaq(res, body);
+      return await handleCreateFaq(res, body);
     }
 
     if (pathname === "/api/admin/site-content/media" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUpsertMedia(res, body);
+      return await handleUpsertMedia(res, body);
     }
 
     if (pathname === "/api/admin/site-content/media/upload" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUploadMedia(res, body);
+      return await handleUploadMedia(res, body);
     }
 
     if (pathname === "/api/admin/site-content/uploads" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUploadSiteAsset(res, body);
+      return await handleUploadSiteAsset(res, body);
     }
 
     if (pathname === "/api/admin/site-content/texts" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUpsertSiteTexts(res, body);
+      return await handleUpsertSiteTexts(res, body);
     }
 
     if (pathname === "/api/admin/site-content/snapshot" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleReplaceSiteContentSnapshot(res, body);
+      return await handleReplaceSiteContentSnapshot(res, body);
     }
 
     const patchDocStatusMatch = pathname.match(/^\/api\/admin\/documents\/([^/]+)\/status$/);
@@ -682,55 +682,55 @@ async function requestHandler(req, res) {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUpdateDocumentStatus(res, patchDocStatusMatch[1], body);
+      return await handleUpdateDocumentStatus(res, patchDocStatusMatch[1], body);
     }
 
     const deleteHomeCardMatch = pathname.match(/^\/api\/admin\/site-content\/home-cards\/([^/]+)$/);
     if (deleteHomeCardMatch && req.method === "DELETE") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleDeleteHomeCard(res, deleteHomeCardMatch[1]);
+      return await handleDeleteHomeCard(res, deleteHomeCardMatch[1]);
     }
 
     const deleteFaqMatch = pathname.match(/^\/api\/admin\/site-content\/faqs\/([^/]+)$/);
     if (deleteFaqMatch && req.method === "DELETE") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleDeleteFaq(res, deleteFaqMatch[1]);
+      return await handleDeleteFaq(res, deleteFaqMatch[1]);
     }
 
     const deleteMediaMatch = pathname.match(/^\/api\/admin\/site-content\/media\/([^/]+)$/);
     if (deleteMediaMatch && req.method === "DELETE") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleResetMedia(res, deleteMediaMatch[1]);
+      return await handleResetMedia(res, deleteMediaMatch[1]);
     }
 
     if (pathname === "/api/mural" && req.method === "GET") {
       const auth = requireAuth(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleGetMural(res);
+      return await handleGetMural(res);
     }
 
     const downloadDocumentMatch = pathname.match(/^\/api\/files\/documents\/([^/]+)$/);
     if (downloadDocumentMatch && req.method === "GET") {
       const auth = requireAuth(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleDownloadDocumentFile(res, auth.user, downloadDocumentMatch[1]);
+      return await handleDownloadDocumentFile(res, auth.user, downloadDocumentMatch[1]);
     }
 
     const downloadInvoiceMatch = pathname.match(/^\/api\/files\/invoices\/([^/]+)$/);
     if (downloadInvoiceMatch && req.method === "GET") {
       const auth = requireAuth(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleDownloadInvoiceFile(res, auth.user, downloadInvoiceMatch[1]);
+      return await handleDownloadInvoiceFile(res, auth.user, downloadInvoiceMatch[1]);
     }
 
     if (pathname === "/api/admin/mural" && req.method === "POST") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleCreateMural(res, body);
+      return await handleCreateMural(res, body);
     }
 
     const patchMuralMatch = pathname.match(/^\/api\/admin\/mural\/([^/]+)$/);
@@ -738,18 +738,18 @@ async function requestHandler(req, res) {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
       const body = await parseJsonBody(req);
-      return handleUpdateMural(res, patchMuralMatch[1], body);
+      return await handleUpdateMural(res, patchMuralMatch[1], body);
     }
 
     const deleteMuralMatch = pathname.match(/^\/api\/admin\/mural\/([^/]+)$/);
     if (deleteMuralMatch && req.method === "DELETE") {
       const auth = requireAdmin(req, res, sessions, getDb());
       if (!auth.ok) return;
-      return handleDeleteMural(res, deleteMuralMatch[1]);
+      return await handleDeleteMural(res, deleteMuralMatch[1]);
     }
 
     if (req.method === "GET") {
-      return serveStatic(pathname, res);
+      return await serveStatic(pathname, res);
     }
 
     return sendJson(res, 404, { error: "Rota não encontrada." });
@@ -1377,23 +1377,22 @@ async function serveStatic(pathname, res) {
   let normalizedPath = pathname === "/" ? "/index.html" : pathname;
   normalizedPath = path.posix.normalize(normalizedPath);
   
-  // Basic security, prevent directory traversal out of ROOT_DIR
-  if (normalizedPath.includes("..")) {
-    return sendJson(res, 403, { error: "Proibido" });
-  }
-  if (isSensitivePublicAssetPath(normalizedPath)) {
-    return sendJson(res, 403, { error: "Acesso direto ao arquivo bloqueado." });
-  }
-
-  // Find out the absolute path
+  // Find out the absolute path preventing directory traversal
   let absolutePath;
   if (normalizedPath.startsWith("/assets/")) {
-    // serves from doce-infancia-gestao/assets/...
     absolutePath = path.join(ROOT_DIR, normalizedPath);
+    if (!absolutePath.startsWith(path.join(ROOT_DIR, "assets"))) {
+      return sendJson(res, 403, { error: "Proibido" });
+    }
   } else {
-    // serves from doce-infancia-gestao/public/...
-    // Note: CSS and JS are inside public directory
     absolutePath = path.join(PUBLIC_DIR, normalizedPath);
+    if (!absolutePath.startsWith(PUBLIC_DIR)) {
+      return sendJson(res, 403, { error: "Proibido" });
+    }
+  }
+
+  if (isSensitivePublicAssetPath(normalizedPath)) {
+    return sendJson(res, 403, { error: "Acesso direto ao arquivo bloqueado." });
   }
 
   const extMap = Object.keys(MIME_TYPES);

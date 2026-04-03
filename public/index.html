@@ -983,86 +983,103 @@
 
       </section>
       <section id="public-convenios" class="public-page hidden">
-        <div class="convenios-hero"
-          style="background: var(--primary); color: white; padding: 60px 20px; text-align: center;">
-          <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Convênios Corporativos</h2>
-          <p style="font-size: 1.125rem; max-width: 600px; margin: 0 auto; line-height: 1.6;">
+        <div class="page-hero page-hero-convenios" data-media-key="pageHeroConvenios">
+          <h2>Convênios Corporativos</h2>
+          <p>
             O Centro Educacional Doce Infância mantem parcerias com industrias e empresas para oferecer facilidades de
             matrícula e benefícios como o Auxilio-Creche aos colaboradores.
           </p>
         </div>
 
-        <section class="institution-section">
-          <h3 class="section-title centered">Empresas Parceiras</h3>
-          <p class="page-intro" style="text-align: center;">Colaboradores destas empresas possuem condições e suporte
-            especial para matrícula e documentação de Auxilio-Creche.</p>
-          <div class="partners-grid compact-grid"
-            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-top: 24px;">
-            <article class="card partner-card"
-              style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding: 30px;">
-              <img src="assets/images/partner-honda.jpg" alt="Honda"
-                style="max-height: 50px; opacity: 0.9; margin-bottom: 12px; filter: grayscale(1) contrast(1.2);" />
-              <h4 style="margin:0; color:#123e7d;">Honda</h4>
+        <!-- NEW BLOCK: WHY BE A PARTNER -->
+        <div class="premium-content-block" style="margin-top: 40px; margin-bottom: 20px;">
+          <h3 class="premium-title" style="text-align: center;" data-edit-key="conv_new_h3_1">Vantagens da Parceria</h3>
+          <p class="premium-page-intro" style="text-align: center; margin-bottom: 30px;" data-edit-key="conv_new_p_1">
+            Acreditamos que o bem-estar da família reflete diretamente no desempenho e satisfação do colaborador. Nossos convênios fortalecem a rede de apoio aos pais que trabalham.
+          </p>
+          <div class="teaching-grid" style="margin-bottom: 40px;">
+            <article class="teaching-card" style="min-height: 220px; height: 220px; background-color: #0d3a77;">
+              <div class="teaching-content">
+                <h4 data-edit-key="conv_new_h4_2">Para a Empresa</h4>
+                <p data-edit-key="conv_new_p_2">Atração e retenção de talentos, redução de absenteísmo, e a certeza de oferecer um benefício de altíssimo valor (subsídio parcial ou integral) aos funcionários.</p>
+              </div>
             </article>
-            <article class="card partner-card"
-              style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding: 30px;">
-              <img src="assets/images/partner-green.jpg" alt="Green"
-                style="max-height: 50px; opacity: 0.9; margin-bottom: 12px; filter: grayscale(1) contrast(1.2);" />
-              <h4 style="margin:0; color:#123e7d;">Green</h4>
-            </article>
-            <article class="card partner-card"
-              style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding: 30px;">
-              <img src="assets/images/partner-multilaser.jpg" alt="Multilaser"
-                style="max-height: 50px; opacity: 0.9; margin-bottom: 12px; filter: grayscale(1) contrast(1.2);" />
-              <h4 style="margin:0; color:#123e7d;">Multilaser</h4>
+            <article class="teaching-card" style="min-height: 220px; height: 220px; background-color: #1a56a4;">
+              <div class="teaching-content">
+                <h4 data-edit-key="conv_new_h4_3">Para o Colaborador</h4>
+                <p data-edit-key="conv_new_p_3">Tranquilidade para trabalhar sabendo que o filho está em um ambiente seguro, estimulante e acolhedor, além de condições financeiras exclusivas na matrícula.</p>
+              </div>
             </article>
           </div>
-        </section>
+        </div>
 
-        <section class="home-enrollment" style="margin: 40px 0 20px;">
+        <div class="premium-content-block" style="background: rgba(233, 243, 255, 0.4); padding: 40px 20px; border-radius: 16px; margin-bottom: 20px;">
+          <h3 class="premium-title" style="text-align: center;" data-edit-key="conv_ep_h3_1">Empresas Parceiras</h3>
+          <p class="premium-page-intro" style="text-align: center; margin-bottom: 30px;" data-edit-key="conv_ep_p_1">
+            Colaboradores destas empresas possuem condições e suporte especial para matrícula e documentação de Auxilio-Creche.
+          </p>
+          <div class="partners-grid">
+            <article class="partner-card">
+              <img src="assets/images/partner-honda.jpg" alt="Honda" class="partner-logo" />
+              <h4 style="margin:0; color:#123e7d;" data-edit-key="conv_ep_h4_2">Honda</h4>
+            </article>
+            <article class="partner-card">
+              <img src="assets/images/partner-green.jpg" alt="Green" class="partner-logo" />
+              <h4 style="margin:0; color:#123e7d;" data-edit-key="conv_ep_h4_3">Green</h4>
+            </article>
+            <article class="partner-card">
+              <img src="assets/images/partner-multilaser.jpg" alt="Multilaser" class="partner-logo" />
+              <h4 style="margin:0; color:#123e7d;" data-edit-key="conv_ep_h4_4">Multilaser</h4>
+            </article>
+          </div>
+        </div>
+
+        <section class="home-enrollment" style="margin: 40px var(--page-pad, 26px) 30px;">
           <div class="enrollment-content" style="grid-template-columns: 1fr;">
             <div class="enrollment-copy">
-              <h3>Passo a Passo para Auxilio-Creche</h3>
-              <p>Siga os passos abaixo para realizar a matrícula do seu filho utilizando o beneficio oferecido pela sua
-                empresa.</p>
+              <h3 data-edit-key="conv_hr_h3_5">Passo a Passo para Auxilio-Creche</h3>
+              <p data-edit-key="conv_hr_p_5">Siga os passos abaixo para realizar a matrícula do seu filho utilizando o beneficio oferecido pela sua empresa.</p>
 
-              <div class="convenios-timeline"
-                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 24px; gap: 24px;">
-                <article class="timeline-item card"
-                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
-                  <h4 style="color:#fff;">1. Consulte o seu RH</h4>
-                  <p style="color:#e9f3ff;">Peca orientações ao setor de Recursos Humanos da sua empresa para confirmar
-                    os termos da parceria e os requisitos do auxilio-creche.</p>
+              <div class="convenios-timeline">
+                <article class="convenios-step-card">
+                  <h4 data-edit-key="conv_hr_h4_6">1. Consulte o seu RH</h4>
+                  <p data-edit-key="conv_hr_p_6">Peça orientações ao setor de Recursos Humanos da sua empresa para confirmar os termos da parceria e os requisitos do auxílio-creche.</p>
                 </article>
-                <article class="timeline-item card"
-                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
-                  <h4 style="color:#fff;">2. Realize o Pagamento Inicial</h4>
-                  <p style="color:#e9f3ff;">Efetue o pagamento da primeira mensalidade ou taxa de matrícula diretamente
-                    em nossa secretaria para garantir a vaga.</p>
+                <article class="convenios-step-card">
+                  <h4 data-edit-key="conv_hr_h4_7">2. Realize o Pagamento</h4>
+                  <p data-edit-key="conv_hr_p_7">Efetue o pagamento da primeira mensalidade ou taxa de matrícula diretamente na secretaria para garantir a vaga.</p>
                 </article>
-                <article class="timeline-item card"
-                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
-                  <h4 style="color:#fff;">3. Retire os Documentos</h4>
-                  <p style="color:#e9f3ff;">Apos a confirmação da matrícula, nossa secretaria fornecera o contrato de
-                    prestação de servicos devidamente assinado pela escola.</p>
+                <article class="convenios-step-card">
+                  <h4 data-edit-key="conv_hr_h4_8">3. Retire os Documentos</h4>
+                  <p data-edit-key="conv_hr_p_8">Após a confirmação, nossa secretaria fornecerá o contrato de prestação de serviços devidamente assinado pela escola.</p>
                 </article>
-                <article class="timeline-item card"
-                  style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
-                  <h4 style="color:#fff;">4. Entregue na Empresa</h4>
-                  <p style="color:#e9f3ff;">Entregue o contrato assinado e o comprovante de pagamento ao RH da sua
-                    empresa para efetivar a solicitação do beneficio e iniciar os repasses.</p>
+                <article class="convenios-step-card">
+                  <h4 data-edit-key="conv_hr_h4_9">4. Entregue na Empresa</h4>
+                  <p data-edit-key="conv_hr_p_9">Entregue o contrato assinado e o comprovante ao RH da sua empresa para efetivar o benefício e iniciar os repasses.</p>
                 </article>
               </div>
             </div>
           </div>
         </section>
 
-        <div class="cards-grid">
-          <article class="card">
-            <h4>Precisa de ajuda?</h4>
-            <p>Se tiver alguma dúvida sobre a validade do seu convênio ou queira agendar uma visita para conhecer nossa
-              estrutura antes de iniciar o processo, dirija-se à secretaria da escola.</p>
-          </article>
+        <!-- NEW BLOCK: CTA -->
+        <div class="premium-content-block" style="text-align: center; padding: 40px 30px; border: 1px solid #bfd9ff; border-radius: 16px; margin: 0 var(--page-pad, 26px) 30px; background: white; box-shadow: 0 10px 30px rgba(18, 65, 134, 0.08);">
+          <h3 data-edit-key="conv_new_h3_4" style="color: #123e7d; margin-top: 0; font-size: 1.8rem;">Sua empresa ainda não é parceira?</h3>
+          <p data-edit-key="conv_new_p_4" style="color: #455f86; margin-bottom: 24px; font-size: 1.1rem; line-height: 1.6; max-width: 600px; margin-left: auto; margin-right: auto;">
+            Indique a Doce Infância para o seu RH ou, se você é representante de um corporativo, entre em contato conosco para formalizarmos um convênio sem custos de adesão.
+          </p>
+          <button class="small-btn primary-btn" data-public-page="contato" data-edit-key="conv_new_span_cta" style="display: inline-block; padding: 14px 28px; border-radius: 8px; background: var(--primary); color: white; text-decoration: none; font-weight: bold; border: none; cursor: pointer; font-size: 1.05rem; transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='none'; this.style.boxShadow='none'">
+            Falar com a Administração
+          </button>
+        </div>
+
+        <div class="premium-content-block">
+          <div class="cards-grid">
+            <article class="shadow-box" style="text-align: center;">
+              <h4 data-edit-key="conv_help_h4_1">Precisa de ajuda?</h4>
+              <p data-edit-key="conv_help_p_1">Se tiver alguma dúvida sobre a validade do seu convênio ou queira agendar uma visita para conhecer nossa estrutura antes de iniciar o processo, dirija-se à secretaria da escola.</p>
+            </article>
+          </div>
         </div>
       </section>
 
